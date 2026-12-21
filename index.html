@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 rx=%224%22 fill=%22%2300f3da%22/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agile Next Generation</title>
+<meta name="claude:search" content="Zweisprachige Diskussionsseite (Deutsch/Englisch) zu agilem Arbeiten mit KI-Tooling: drei Ergänzungen zum Agilen Manifest, ein klickbares Scrum-Zyklus-Diagramm und ein Kanban-Board mit einem erfundenen Beispielsprint, den man Tag für Tag abspielen und dessen Tickets man öffnen kann. Dunkle Flächen mit Punkteraster, Türkis als Akzent, Manrope-Schrift. Darunter Themen-Threads zum Kommentieren.">
+<meta name="description" content="Agile Next Generation: Wie muss sich die agile Idee anpassen, damit sie mit KI-Tooling noch trägt? / How does agile need to change to hold up with AI tooling?">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<nav class="nav" data-i18n-aria="nav.aria">
+  <div class="wrap">
+    <a class="logo" href="#top"><i></i>Agile NG</a>
+    <ul>
+      <li><a href="#prinzipien" data-i18n="nav.principles"></a></li>
+      <li><a href="#zyklus" data-i18n="nav.cycle"></a></li>
+      <li><a href="#flow" data-i18n="nav.flow"></a></li>
+      <li><a href="#diskussion" data-i18n="nav.discuss"></a></li>
+    </ul>
+    <div class="lang" id="langswitch" role="group" data-i18n-aria="nav.lang"></div>
+  </div>
+</nav>
+
+<header id="top" class="dark dots hero on-dark">
+  <div class="wrap">
+    <div class="eyebrow" data-i18n="hero.eyebrow"></div>
+    <h1 class="display" data-i18n="hero.title"></h1>
+    <p class="lead" data-i18n="hero.lead"></p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#flow" data-i18n="hero.cta1"></a>
+      <a class="btn btn-secondary" href="#diskussion" data-i18n="hero.cta2"></a>
+    </div>
+    <div class="hero-note small" data-i18n="hero.note"></div>
+  </div>
+</header>
+
+<main>
+<section id="prinzipien">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-i18n="pr.eyebrow"></div>
+      <h2 class="h1" data-i18n="pr.title"></h2>
+      <p class="lead muted" data-i18n="pr.lead"></p>
+    </div>
+    <div class="manifest" id="manifest"></div>
+    <p class="manifest-foot" data-i18n="pr.foot"></p>
+  </div>
+</section>
+
+<section id="zyklus" class="subtle dots-light">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-i18n="cy.eyebrow"></div>
+      <h2 class="h1" data-i18n="cy.title"></h2>
+      <p class="lead muted" data-i18n="cy.lead"></p>
+    </div>
+    <div class="flow-card">
+      <div class="flow-scroll"><svg class="flow-svg" id="flowsvg" viewBox="0 0 1200 430" role="group"></svg></div>
+      <div class="flow-info">
+        <div class="panel" id="flowpanel" aria-live="polite"></div>
+        <div>
+          <p class="small muted" style="margin:0 0 12px" data-i18n="cy.changes"></p>
+          <dl class="kv" id="cychanges"></dl>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="flow">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-i18n="fl.eyebrow"></div>
+      <h2 class="h1" data-i18n="fl.title"></h2>
+      <p class="lead muted" data-i18n="fl.lead"></p>
+    </div>
+
+    <div class="player" role="group" data-i18n-aria="fl.player">
+      <button class="iconbtn" id="prev" data-i18n-aria="fl.prev">&#9664;</button>
+      <button class="iconbtn play" id="play">&#9654;</button>
+      <button class="iconbtn" id="next" data-i18n-aria="fl.next">&#9654;&#9654;</button>
+      <div><div class="day" id="daylbl"></div><div class="daysub" id="daysub"></div></div>
+      <label class="sr" for="dayrange" data-i18n="fl.range"></label>
+      <input type="range" id="dayrange" min="1" max="10" value="1">
+    </div>
+
+    <div class="events" aria-live="polite"><ul id="events"></ul></div>
+
+    <div class="meters">
+      <div class="meter" id="m-disc"><div class="lbl"><span>Discovery</span><span data-i18n="fl.wip3"></span></div><div class="val"></div><div class="bar"><span></span></div></div>
+      <div class="meter" id="m-build"><div class="lbl"><span>Build</span><span data-i18n="fl.wip5"></span></div><div class="val"></div><div class="bar"><span></span></div></div>
+      <div class="meter" id="m-verify"><div class="lbl"><span data-i18n="fl.rpVerify"></span><span data-i18n="fl.limit13"></span></div><div class="val"></div><div class="bar"><span></span></div></div>
+      <div class="meter" id="m-cap"><div class="lbl"><span data-i18n="fl.capPlan"></span><span data-i18n="fl.capIs"></span></div>
+        <div class="cap" id="capplan"></div>
+        <div class="cap" id="capist"></div>
+      </div>
+    </div>
+
+    <div class="legend" id="legend"></div>
+    <div class="backlog" id="backlog"></div>
+    <div class="board" id="board"></div>
+
+    <div class="signals" id="signals"></div>
+    <p class="small muted" style="margin-top:12px" data-i18n="fl.signalsNote"></p>
+  </div>
+</section>
+
+<section id="diskussion" class="dark dots on-dark">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow" data-i18n="di.eyebrow"></div>
+      <h2 class="h1" data-i18n="di.title"></h2>
+      <p class="lead" style="color:rgba(255,255,255,.82)" data-i18n="di.lead"></p>
+    </div>
+    <div class="disc-grid">
+      <div class="topics" id="topics" role="group" data-i18n-aria="di.topicsAria"></div>
+      <div class="disc-panel">
+        <div class="h3" id="disc-title" style="margin-bottom:4px"></div>
+        <p class="small muted" id="disc-q" style="margin:0 0 16px"></p>
+        <div id="giscus-slot"></div>
+      </div>
+    </div>
+    <div class="disc-alt">
+      <span data-i18n="di.alt"></span>
+      <button class="btn btn-secondary" id="hypo" style="padding:8px 14px;font-size:14px"></button>
+      <span class="small" id="hypo-note"></span>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span data-i18n="ft.left"></span>
+    <span data-i18n="ft.right"></span>
+  </div>
+</footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dr-title" aria-hidden="true">
+  <header><button class="close" id="dr-close">&#10005;</button><div id="dr-head"></div></header>
+  <div class="body" id="dr-body"></div>
+</aside>
+
+<script src="lang/de.js"></script>
+<script src="lang/en.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
