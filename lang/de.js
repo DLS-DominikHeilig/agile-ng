@@ -128,11 +128,11 @@ window.AGILE_I18N.de = {
     { left: "Individuen und Interaktionen", right: "Prozesse und Werkzeuge", base: "Klare Prozesse",
       text: "Wenn alle mit eigenen Agenten bauen, muss klar sein, wer woran arbeitet." },
     { left: "Funktionierende Software", right: "umfassende Dokumentation", base: "Lebende Dokumentation",
-      text: "Die KI baut nach dem, was dort steht. Ist es veraltet, baut sie das Falsche." },
+      text: "Agenten halten sie aktuell. So sehen alle, was gilt, und die KI hat den Kontext, den sie zum Bauen braucht." },
     { left: "Zusammenarbeit mit dem Kunden", right: "Vertragsverhandlung", now: "Zusammenarbeit mit Stakeholdern", base: "Discovery mit Appetite",
-      text: "Findet mit Kund:innen, Support, Vertrieb und Recht heraus, was gebraucht wird. Appetite heißt: Wie viel ist uns das wert?" },
+      text: "Anfragen kommen jederzeit rein und sind für alle sichtbar. Die Discovery klärt laufend, was dahintersteckt und wie viel es euch wert ist: euer Appetite." },
     { left: "Reagieren auf Veränderung", right: "das Befolgen eines Plans", base: "Klare Richtung",
-      text: "KI-Modelle, Gesetze, Technik und Markt ändern sich ständig. Wer seine Richtung kennt, weiß, was davon wichtig ist." }
+      text: "Das bleibt und wird noch wichtiger, denn KI-Modelle, Gesetze und Markt ändern sich ständig. Wie weit könnt ihr euch im eigenen Umfeld verändern, und wann müsst ihr darüber hinaus?" }
   ],
 
   flow: {
@@ -305,7 +305,7 @@ window.AGILE_I18N.de = {
   topics: {
     allgemein: ["Allgemein", "Wie genau muss eine Anforderung sein, und ab wann ist es wieder Wasserfall?"],
     p1: ["Klare Prozesse", "Wie verhindert ihr, dass ihr mit KI aneinander vorbeibaut?"],
-    p2: ["Lebende Dokumentation", "Wer hält bei euch die Dokumentation aktuell?"],
+    p2: ["Lebende Dokumentation", "Wer prüft bei euch, was Agenten in die Dokumentation schreiben?"],
     p3: ["Discovery mit Appetite", "Wie entscheidet ihr, wie viel euch eine Idee wert ist?"],
     p4: ["Klare Richtung", "Welche Veränderung habt ihr zuletzt bewusst ignoriert?"],
     zyklus: ["Der Zyklus", "Braucht ihr den Sprint noch?"],

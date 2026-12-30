@@ -126,11 +126,11 @@ window.AGILE_I18N.en = {
     { left: "Individuals and interactions", right: "processes and tools", base: "Clear processes",
       text: "When everyone builds with their own agents, it has to be clear who is working on what." },
     { left: "Working software", right: "comprehensive documentation", base: "Living documentation",
-      text: "AI builds what it says there. If it is out of date, AI builds the wrong thing." },
+      text: "Agents keep it up to date. Everyone can see what applies, and AI has the context it needs to build." },
     { left: "Customer collaboration", right: "contract negotiation", now: "Stakeholder collaboration", base: "Discovery with appetite",
-      text: "Find out what is needed together with customers, support, sales and legal. Appetite means: how much is this worth to us?" },
+      text: "Requests come in at any time and everyone can see them. Discovery continuously works out what is behind them and how much they are worth to you: your appetite." },
     { left: "Responding to change", right: "following a plan", base: "Clear direction",
-      text: "AI models, laws, technology and markets keep changing. If you know your direction, you know which changes matter." }
+      text: "This stays and matters even more, because AI models, laws and markets keep changing. How far can you change within your own context, and when do you have to go beyond it?" }
   ],
 
   flow: {
@@ -303,7 +303,7 @@ window.AGILE_I18N.en = {
   topics: {
     allgemein: ["General", "How precise does a requirement need to be, and when is it waterfall again?"],
     p1: ["Clear processes", "How do you keep people from building past each other with AI?"],
-    p2: ["Living documentation", "Who keeps the documentation up to date in your team?"],
+    p2: ["Living documentation", "Who in your team checks what agents write into the documentation?"],
     p3: ["Discovery with appetite", "How do you decide how much an idea is worth to you?"],
     p4: ["Clear direction", "Which change did you last ignore on purpose?"],
     zyklus: ["The cycle", "Do you still need the sprint?"],
