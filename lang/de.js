@@ -16,7 +16,7 @@ window.AGILE_I18N.de = {
 
     "hero.eyebrow": "Agile Next Generation · Offener Entwurf",
     "hero.title": "Agil, wenn Bauen <em>billig</em> ist.",
-    "hero.lead": "Die KI baut in Stunden, wofür ein Team früher Wochen brauchte. Prüfen und Entscheiden dauern so lange wie vorher.",
+    "hero.lead": "Die KI baut in Stunden, wofür ein Team früher Wochen brauchte. Umso wichtiger ist die Discovery: vorher herausfinden, was Kund:innen brauchen. Und hinterher muss jemand prüfen und entscheiden, ob es bleibt.",
     "hero.cta1": "Beispiel-Sprint ansehen",
 
     "pr.title": "Drei Ergänzungen zum Agilen Manifest",
@@ -130,8 +130,8 @@ window.AGILE_I18N.de = {
   ],
 
   flow: {
-    backlog: { t: "Backlog", sub: "Annahmen",
-      d: "Hier stehen Annahmen, die ihr testen wollt. Was nicht auf das Produktziel einzahlt, fliegt raus.",
+    backlog: { t: "Backlog", sub: "mit Discovery",
+      d: "Hier stehen Annahmen. In der Discovery sprecht ihr mit Kund:innen und testet sie, bevor gebaut wird. Was nicht auf das Produktziel einzahlt, fliegt raus.",
       ask: "Wie viel Zeit ist uns die Antwort wert?" },
     planning: { t: "Planning", sub: "Tickets wählen",
       d: "Ihr wählt Tickets für den Sprint. Geschätzt wird in Review Points: Wie viel Arbeit macht es, das Ergebnis zu prüfen?",

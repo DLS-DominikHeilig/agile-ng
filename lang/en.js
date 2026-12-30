@@ -14,7 +14,7 @@ window.AGILE_I18N.en = {
 
     "hero.eyebrow": "Agile Next Generation · Open draft",
     "hero.title": "Agile, when building is <em>cheap</em>.",
-    "hero.lead": "AI builds in hours what used to take a team weeks. Checking and deciding take as long as they always did.",
+    "hero.lead": "AI builds in hours what used to take a team weeks. That makes discovery matter even more: finding out first what customers need. And afterwards someone has to check the result and decide whether it stays.",
     "hero.cta1": "See an example sprint",
 
     "pr.title": "Three additions to the Agile Manifesto",
@@ -128,8 +128,8 @@ window.AGILE_I18N.en = {
   ],
 
   flow: {
-    backlog: { t: "Backlog", sub: "assumptions",
-      d: "This holds the assumptions you want to test. Anything that does not support the product goal goes out.",
+    backlog: { t: "Backlog", sub: "with discovery",
+      d: "This holds your assumptions. In discovery you talk to customers and test them before anything is built. Anything that does not support the product goal goes out.",
       ask: "How much time is the answer worth to us?" },
     planning: { t: "Planning", sub: "choose tickets",
       d: "You choose tickets for the sprint. You estimate in Review Points: how much work is it to check the result?",
