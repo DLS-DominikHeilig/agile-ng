@@ -14,7 +14,7 @@ window.AGILE_I18N.en = {
 
     "hero.eyebrow": "Agile Next Generation · Open draft",
     "hero.title": "Is the new agile an <em>Agile Waterfall</em>?",
-    "hero.lead": "With AI the old order is back: find out what customers need, write it down precisely, then build. Only now one pass takes days, not years.",
+    "hero.lead": "With AI the old order is back: find out what customers need, write it down precisely, then build. Because one pass takes only days, not months.",
     "hero.cta1": "See an example sprint",
 
     "pr.title": "What stood on the right in 2001 now carries the left",

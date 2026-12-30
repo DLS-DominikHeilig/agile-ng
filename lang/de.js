@@ -16,7 +16,7 @@ window.AGILE_I18N.de = {
 
     "hero.eyebrow": "Agile Next Generation · Offener Entwurf",
     "hero.title": "Is the new agile an <em>Agile Waterfall</em>?",
-    "hero.lead": "Mit KI gilt wieder: erst herausfinden, was Kund:innen brauchen, dann genau aufschreiben, dann bauen. Nur dauert ein Durchlauf Tage und keine Jahre.",
+    "hero.lead": "Mit KI gilt wieder: erst herausfinden, was Kund:innen brauchen, dann genau aufschreiben, dann bauen. Denn ein Durchlauf dauert nur Tage und nicht Monate.",
     "hero.cta1": "Beispiel-Sprint ansehen",
 
     "pr.title": "Was 2001 rechts stand, trägt jetzt die linke Seite",
