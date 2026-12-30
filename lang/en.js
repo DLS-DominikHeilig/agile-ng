@@ -34,13 +34,13 @@ window.AGILE_I18N.en = {
     "cy.aria": "Cycle diagram",
     "cy.sprint": "SPRINT · 1 TO 2 WEEKS",
     "cy.flowcheck": "Daily: what is waiting to be checked?",
-    "cy.pillAppetite": "Time budget",
+    "cy.pillAppetite": "Appetite",
     "cy.pillNone": "no points",
     "cy.pillRP": "Review Points",
 
     "fl.title": "Receiptbox, Sprint 14",
     "fl.lead": "<b>Receiptbox</b> is a made-up app for tax receipts. Product goal: no receipt is missing at the end of the year. Press play or open a ticket.",
-    "fl.budget": "Time budget {s}",
+    "fl.budget": "Appetite {s}",
     "fl.player": "Play the sprint",
     "fl.prev": "Previous day",
     "fl.next": "Next day",
@@ -65,7 +65,7 @@ window.AGILE_I18N.en = {
     "fl.evals": "Evals",
     "fl.capLabels": { produkt: "Product", experiment: "Exp.", harness: "Tech", bugfix: "Bug" },
 
-    "col.discovery": ["Discovery", "Is it worth it? WIP 3", "Time budget S / M / L"],
+    "col.discovery": ["Discovery", "Is it worth it? WIP 3", "Appetite S / M / L"],
     "col.build": ["Build", "only with test criteria, WIP 5", "no points"],
     "col.verify": ["Verify", "incl. experiments, max. 13 points", "Review Points"],
     "col.learn": ["Learn", "What did we learn?", "Decision"],
@@ -127,8 +127,8 @@ window.AGILE_I18N.en = {
       text: "When everyone builds with their own agents, it has to be clear who is working on what." },
     { left: "Working software", right: "comprehensive documentation", base: "Living documentation",
       text: "AI builds what it says there. If it is out of date, AI builds the wrong thing." },
-    { left: "Customer collaboration", right: "contract negotiation", base: "Clear agreements",
-      text: "Who is it for, why, how much is it worth to us, and how will we recognize success?" },
+    { left: "Customer collaboration", right: "contract negotiation", now: "Stakeholder collaboration", base: "Discovery with appetite",
+      text: "Find out what is needed together with customers, support, sales and legal. Appetite means: how much is this worth to us?" },
     { left: "Responding to change", right: "following a plan", base: "Clear direction",
       text: "AI models, laws, technology and markets keep changing. If you know your direction, you know which changes matter." }
   ],
@@ -268,9 +268,9 @@ window.AGILE_I18N.en = {
       wette: "A direct export to the tax advisor saves people a step.",
       outcome: "Share of people who export",
       nz: [], dop: [], slices: [],
-      notes: ["Start with time budget M (3 days).",
+      notes: ["Start with appetite M (3 days).",
               "8 interviews: 7 of 8 already use their tax advisor's portal.",
-              "Time budget used up, assumption disproven. Discarded before anything was built."],
+              "Appetite used up, assumption disproven. Discarded before anything was built."],
       learning: "The bottleneck is not the export, it is collecting the receipts."
     },
     "BB-108": {
@@ -304,7 +304,7 @@ window.AGILE_I18N.en = {
     allgemein: ["General", "How precise does a requirement need to be, and when is it waterfall again?"],
     p1: ["Clear processes", "How do you keep people from building past each other with AI?"],
     p2: ["Living documentation", "Who keeps the documentation up to date in your team?"],
-    p3: ["Clear agreements", "What do you need to settle with customers before AI builds?"],
+    p3: ["Discovery with appetite", "How do you decide how much an idea is worth to you?"],
     p4: ["Clear direction", "Which change did you last ignore on purpose?"],
     zyklus: ["The cycle", "Do you still need the sprint?"],
     flow: ["The example sprint", "What would go differently in your team?"]

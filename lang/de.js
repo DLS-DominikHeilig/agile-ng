@@ -36,13 +36,13 @@ window.AGILE_I18N.de = {
     "cy.aria": "Zyklus-Diagramm",
     "cy.sprint": "SPRINT · 1 BIS 2 WOCHEN",
     "cy.flowcheck": "Daily: Was wartet auf Prüfung?",
-    "cy.pillAppetite": "Zeitbudget",
+    "cy.pillAppetite": "Appetite",
     "cy.pillNone": "keine Punkte",
     "cy.pillRP": "Review Points",
 
     "fl.title": "Belegbox, Sprint 14",
     "fl.lead": "<b>Belegbox</b> ist eine erfundene App für Steuerbelege. Produktziel: Am Jahresende fehlt kein Beleg. Drück auf Play oder öffne ein Ticket.",
-    "fl.budget": "Zeitbudget {s}",
+    "fl.budget": "Appetite {s}",
     "fl.player": "Sprint abspielen",
     "fl.prev": "Vorheriger Tag",
     "fl.next": "Nächster Tag",
@@ -67,7 +67,7 @@ window.AGILE_I18N.de = {
     "fl.evals": "Evals",
     "fl.capLabels": { produkt: "Produkt", experiment: "Exp.", harness: "Technik", bugfix: "Bug" },
 
-    "col.discovery": ["Discovery", "Lohnt sich das? WIP 3", "Zeitbudget S / M / L"],
+    "col.discovery": ["Discovery", "Lohnt sich das? WIP 3", "Appetite S / M / L"],
     "col.build": ["Build", "nur mit Testkriterien, WIP 5", "keine Punkte"],
     "col.verify": ["Verify", "inkl. Experimente, max. 13 Punkte", "Review Points"],
     "col.learn": ["Learn", "Was haben wir gelernt?", "Entscheidung"],
@@ -129,8 +129,8 @@ window.AGILE_I18N.de = {
       text: "Wenn alle mit eigenen Agenten bauen, muss klar sein, wer woran arbeitet." },
     { left: "Funktionierende Software", right: "umfassende Dokumentation", base: "Lebende Dokumentation",
       text: "Die KI baut nach dem, was dort steht. Ist es veraltet, baut sie das Falsche." },
-    { left: "Zusammenarbeit mit dem Kunden", right: "Vertragsverhandlung", base: "Klare Vereinbarungen",
-      text: "Für wen, warum, wie viel ist es uns wert und woran erkennen wir Erfolg?" },
+    { left: "Zusammenarbeit mit dem Kunden", right: "Vertragsverhandlung", now: "Zusammenarbeit mit Stakeholdern", base: "Discovery mit Appetite",
+      text: "Findet mit Kund:innen, Support, Vertrieb und Recht heraus, was gebraucht wird. Appetite heißt: Wie viel ist uns das wert?" },
     { left: "Reagieren auf Veränderung", right: "das Befolgen eines Plans", base: "Klare Richtung",
       text: "KI-Modelle, Gesetze, Technik und Markt ändern sich ständig. Wer seine Richtung kennt, weiß, was davon wichtig ist." }
   ],
@@ -270,9 +270,9 @@ window.AGILE_I18N.de = {
       wette: "Ein direkter Export an die Steuerberatung spart Nutzer:innen einen Arbeitsschritt.",
       outcome: "Anteil der Nutzer:innen, die exportieren",
       nz: [], dop: [], slices: [],
-      notes: ["Start mit Zeitbudget M (3 Tage).",
+      notes: ["Start mit Appetite M (3 Tage).",
               "8 Interviews: 7 von 8 nutzen bereits das Portal ihrer Steuerberatung.",
-              "Zeitbudget aufgebraucht, Annahme widerlegt. Verworfen, bevor gebaut wurde."],
+              "Appetite aufgebraucht, Annahme widerlegt. Verworfen, bevor gebaut wurde."],
       learning: "Der Engpass ist nicht der Export, sondern das Sammeln der Belege."
     },
     "BB-108": {
@@ -306,7 +306,7 @@ window.AGILE_I18N.de = {
     allgemein: ["Allgemein", "Wie genau muss eine Anforderung sein, und ab wann ist es wieder Wasserfall?"],
     p1: ["Klare Prozesse", "Wie verhindert ihr, dass ihr mit KI aneinander vorbeibaut?"],
     p2: ["Lebende Dokumentation", "Wer hält bei euch die Dokumentation aktuell?"],
-    p3: ["Klare Vereinbarungen", "Was müsst ihr mit Kund:innen klären, bevor die KI baut?"],
+    p3: ["Discovery mit Appetite", "Wie entscheidet ihr, wie viel euch eine Idee wert ist?"],
     p4: ["Klare Richtung", "Welche Veränderung habt ihr zuletzt bewusst ignoriert?"],
     zyklus: ["Der Zyklus", "Braucht ihr den Sprint noch?"],
     flow: ["Der Beispiel-Sprint", "Was würde in eurem Team anders laufen?"]
