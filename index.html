@@ -15,8 +15,8 @@
   <div class="wrap">
     <a class="logo" href="#top"><i></i>Agile NG</a>
     <ul>
-      <li><a href="#zyklus" data-i18n="nav.cycle"></a></li>
       <li><a href="#prinzipien" data-i18n="nav.principles"></a></li>
+      <li><a href="#zyklus" data-i18n="nav.cycle"></a></li>
       <li><a href="#flow" data-i18n="nav.flow"></a></li>
       <li><a href="#diskussion" data-i18n="nav.discuss"></a></li>
     </ul>
@@ -25,17 +25,30 @@
 </nav>
 
 <header id="top" class="dark dots hero on-dark">
-  <div class="wrap">
+  <div class="wrap hero-grid">
+   <div>
     <div class="eyebrow" data-i18n="hero.eyebrow"></div>
     <h1 class="display" data-i18n="hero.title"></h1>
     <p class="lead" data-i18n="hero.lead"></p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="#flow" data-i18n="hero.cta1"></a>
     </div>
+   </div>
+   <svg class="wf" id="wfsvg" viewBox="0 0 450 345" role="img"></svg>
   </div>
 </header>
 
 <main>
+<section id="prinzipien">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="h1" data-i18n="pr.title"></h2>
+      <p class="lead muted" data-i18n="pr.lead"></p>
+    </div>
+    <div class="manifest" id="manifest"></div>
+  </div>
+</section>
+
 <section id="zyklus" class="subtle dots-light">
   <div class="wrap">
     <div class="sec-head">
@@ -56,15 +69,6 @@
       <figcaption data-i18n="q1.by"></figcaption>
     </figure>
     <p class="quote-so" data-i18n="q1.so"></p>
-  </div>
-</section>
-
-<section id="prinzipien">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2 class="h1" data-i18n="pr.title"></h2>
-    </div>
-    <div class="manifest" id="manifest"></div>
   </div>
 </section>
 

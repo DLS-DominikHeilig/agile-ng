@@ -8,19 +8,26 @@ window.AGILE_I18N.de = {
 
   ui: {
     "nav.aria": "Hauptnavigation",
-    "nav.principles": "Prinzipien",
+    "nav.principles": "Was sich ändert",
     "nav.cycle": "Zyklus",
     "nav.flow": "Beispiel-Sprint",
     "nav.discuss": "Diskussion",
     "nav.lang": "Sprache wählen",
 
     "hero.eyebrow": "Agile Next Generation · Offener Entwurf",
-    "hero.title": "Agil, wenn Bauen <em>billig</em> ist.",
-    "hero.lead": "Die KI baut in Stunden, wofür ein Team früher Wochen brauchte. Umso wichtiger ist die Discovery: vorher herausfinden, was Kund:innen brauchen. Und hinterher muss jemand prüfen und entscheiden, ob es bleibt.",
+    "hero.title": "Is the new agile an <em>Agile Waterfall</em>?",
+    "hero.lead": "Mit KI gilt wieder: erst herausfinden, was Kund:innen brauchen, dann genau aufschreiben, dann bauen. Nur dauert ein Durchlauf Tage und keine Jahre.",
     "hero.cta1": "Beispiel-Sprint ansehen",
 
-    "pr.title": "Drei Ergänzungen zum Agilen Manifest",
-    "pr.try": "Probiert das:",
+    "pr.title": "Was 2001 rechts stand, trägt jetzt die linke Seite",
+    "pr.lead": "Prozesse, Dokumentation, Verträge und Pläne waren teuer. Mit KI sind sie schnell geschrieben. Und ohne sie baut die KI am Team vorbei.",
+    "pr.then": "Agiles Manifest, 2001",
+    "pr.now": "Mit KI",
+    "pr.over": "mehr als",
+    "pr.carries": "getragen von",
+    "wf.aria": "Ablauf als Wasserfall: Discovery, Anforderung, Build, Prüfen, danach von vorn",
+    "wf.steps": ["Discovery", "Anforderung", "Build", "Prüfen"],
+    "wf.loop": "nach Tagen von vorn",
     "pr.discuss": "Dazu diskutieren",
 
     "cy.title": "Scrum, wenn die KI baut",
@@ -118,15 +125,14 @@ window.AGILE_I18N.de = {
   },
 
   principles: [
-    { title: "Zählt, was ihr gelernt habt",
-      text: "Zehn ausgelieferte Features sagen noch nicht, ob eines davon jemandem hilft.",
-      tryit: "Nennt im nächsten Review zu jedem Feature eine Zahl oder eine Kundenaussage." },
-    { title: "Erst testen können, dann bauen",
-      text: "Fünf Pull Requests am Vormittag nützen nichts, wenn am Freitag drei noch ungeprüft sind.",
-      tryit: "Schreibt vor dem Bauen einen Satz auf: „Es funktioniert, wenn …“" },
-    { title: "Verwerfen ist erlaubt",
-      text: "Jedes Feature muss gewartet werden, auch wenn es nur einen Nachmittag gekostet hat.",
-      tryit: "Sucht ein Feature, das kaum jemand nutzt, und entscheidet im nächsten Sprint, ob es bleibt." }
+    { left: "Individuen und Interaktionen", right: "Prozesse und Werkzeuge", base: "Klare Prozesse",
+      text: "Wenn alle mit eigenen Agenten bauen, muss klar sein, wer woran arbeitet." },
+    { left: "Funktionierende Software", right: "umfassende Dokumentation", base: "Lebende Dokumentation",
+      text: "Die KI baut nach dem, was dort steht. Ist es veraltet, baut sie das Falsche." },
+    { left: "Zusammenarbeit mit dem Kunden", right: "Vertragsverhandlung", base: "Klare Vereinbarungen",
+      text: "Für wen, warum, wie viel ist es uns wert und woran erkennen wir Erfolg?" },
+    { left: "Reagieren auf Veränderung", right: "das Befolgen eines Plans", base: "Gute Pläne",
+      text: "Ändert sich der Markt, schreibt ihr den Plan um und die KI baut neu." }
   ],
 
   flow: {
@@ -298,9 +304,10 @@ window.AGILE_I18N.de = {
 
   topics: {
     allgemein: ["Allgemein", "Wo hakt es bei euch, seit die KI mitbaut?"],
-    p1: ["Zählt, was ihr gelernt habt", "Woran seht ihr, dass ein Sprint etwas gebracht hat?"],
-    p2: ["Erst testen können, dann bauen", "Könnt ihr den Prüfaufwand vorab schätzen, oder seht ihr ihn erst am Ergebnis?"],
-    p3: ["Verwerfen ist erlaubt", "Wer darf bei euch ein fertiges Feature löschen?"],
+    p1: ["Klare Prozesse", "Wie verhindert ihr, dass ihr mit KI aneinander vorbeibaut?"],
+    p2: ["Lebende Dokumentation", "Wer hält bei euch die Dokumentation aktuell?"],
+    p3: ["Klare Vereinbarungen", "Was müsst ihr mit Kund:innen klären, bevor die KI baut?"],
+    p4: ["Gute Pläne", "Wie genau muss eine Anforderung sein, und ab wann ist es wieder Wasserfall?"],
     zyklus: ["Der Zyklus", "Braucht ihr den Sprint noch?"],
     flow: ["Der Beispiel-Sprint", "Was würde in eurem Team anders laufen?"]
   }

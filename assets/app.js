@@ -14,8 +14,8 @@ const GISCUS = {
 /* ===== Sprachunabhängige Daten ===== */
 const LANGS = Object.keys(window.AGILE_I18N);
 const TYPE_COLORS = { produkt: "var(--blue)", experiment: "var(--tq)", harness: "var(--n300)", bugfix: "var(--red)" };
-const PRINCIPLE_IDS = ["p1", "p2", "p3"];
-const TOPIC_IDS = ["allgemein", "p1", "p2", "p3", "zyklus", "flow"];
+const PRINCIPLE_IDS = ["p1", "p2", "p3", "p4"];
+const TOPIC_IDS = ["allgemein", "p1", "p2", "p3", "p4", "zyklus", "flow"];
 
 /* steps: [Tag, Spalte]; die Notiz zu jedem Schritt steht im Sprachpaket (tickets[id].notes, gleiche Reihenfolge).
    slices: Prüfart je Prüfscheibe; Name und Nachweis stehen im Sprachpaket. */
@@ -96,14 +96,31 @@ function applyStatic() {
   setPlayLabel();
 }
 
-/* ===== Prinzipien ===== */
+/* ===== Wasserfall im Einstieg ===== */
+function renderWaterfall() {
+  const steps = u("wf.steps"), w = 170, h = 52, dx = 86, dy = 82;
+  let s = `<defs><marker id="wfa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#fff"/></marker>
+    <marker id="wfl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#00f3da"/></marker></defs>`;
+  steps.forEach((t, i) => {
+    const x = 10 + i * dx, y = 10 + i * dy;
+    s += `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="#fff"/><text x="${x + w / 2}" y="${y + 32}" text-anchor="middle" font-size="17" font-weight="800" fill="#222">${esc(t)}</text>`;
+    if (i < steps.length - 1) s += `<path d="M${x + w} ${y + h / 2} H${x + w + 34} V${y + dy - 4}" fill="none" stroke="#fff" stroke-width="2" marker-end="url(#wfa)"/>`;
+  });
+  const lx = 10 + (steps.length - 1) * dx, ly = 10 + (steps.length - 1) * dy + h / 2;
+  s += `<path d="M${lx} ${ly} H50 V${10 + h + 4}" fill="none" stroke="#00f3da" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#wfl)"/>`;
+  s += `<text x="62" y="${ly + 26}" font-size="15" font-weight="600" fill="#00f3da">${esc(u("wf.loop"))}</text>`;
+  $("#wfsvg").innerHTML = s; $("#wfsvg").setAttribute("aria-label", u("wf.aria"));
+}
+
+/* ===== Was sich ändert: die vier Werte ===== */
 function renderPrinciples() {
   $("#manifest").innerHTML = L().principles.map((p, i) => `
-    <article class="principle">
-      <h3>${esc(p.title)}</h3>
-      <p>${esc(p.text)}</p>
-      <div class="try"><b>${esc(u("pr.try"))}</b> ${esc(p.tryit)}</div>
-      <button class="discuss-link" data-topic="${PRINCIPLE_IDS[i]}">${esc(u("pr.discuss"))}</button>
+    <article class="value">
+      <div class="then"><div class="tl">${esc(u("pr.then"))}</div><b>${esc(p.left)}</b> ${esc(u("pr.over"))} ${esc(p.right)}</div>
+      <div class="now"><div class="tl">${esc(u("pr.now"))}</div>
+        <div class="stack"><div class="top">${esc(p.left)}</div><div class="base"><span>${esc(u("pr.carries"))}</span>${esc(p.base)}</div></div></div>
+      <div class="why"><p>${esc(p.text)}</p>
+        <button class="discuss-link" data-topic="${PRINCIPLE_IDS[i]}">${esc(u("pr.discuss"))}</button></div>
     </article>`).join("");
 }
 
@@ -317,7 +334,7 @@ $("#hypo").onclick = () => {
 
 /* ===== Start ===== */
 function renderAll() {
-  applyStatic(); renderPrinciples(); renderFlow(); renderLegend(); renderBoard(false); renderTopics();
+  applyStatic(); renderWaterfall(); renderPrinciples(); renderFlow(); renderLegend(); renderBoard(false); renderTopics();
   if (openId) openTicket(openId, true);
 }
 renderAll();

@@ -79,13 +79,22 @@ section{padding:72px 0}
 .hero .lead{max-width:680px;margin:24px 0 40px;color:rgba(255,255,255,.82)}
 .hero-actions{display:flex;gap:16px;flex-wrap:wrap}
 
-/* manifest */
-.manifest{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-@media (max-width:900px){.manifest{grid-template-columns:1fr}}
-.principle{background:var(--n0);border:1px solid var(--border);border-radius:var(--r-lg);padding:32px;display:flex;flex-direction:column;gap:16px;box-shadow:var(--shadow)}
-.principle h3{font-size:26px;line-height:32px;font-weight:800;letter-spacing:-.6px}
-.principle p{margin:0;color:var(--text2)}
-.principle .try{background:#e3fffb;border-radius:var(--r-md);padding:14px 16px;margin-top:auto}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:56px;align-items:center}
+.wf{width:100%;height:auto;max-width:460px;font-family:var(--font)}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:48px}}
+
+/* vier Werte: 2001 und heute */
+.value{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:32px;align-items:center;padding:28px 0;border-top:1px solid var(--border)}
+.value .tl{font-size:13px;line-height:18px;font-weight:600;color:var(--text2);margin-bottom:8px}
+.value .then{color:var(--text2);font-size:17px;line-height:26px}
+.value .then b{color:var(--text)}
+.stack{text-align:center;font-weight:800;font-size:18px;line-height:24px}
+.stack .top{margin:0 28px;padding:14px 16px;border:1.5px solid var(--n800);border-bottom:0;border-radius:var(--r-md) var(--r-md) 0 0;background:var(--n0)}
+.stack .base{padding:12px 16px 16px;border-radius:var(--r-md);background:var(--tq)}
+.stack .base span{display:block;font-size:13px;line-height:18px;font-weight:600}
+.value .why p{margin:0 0 10px}
+@media (min-width:901px){.value:not(:first-child) .tl{display:none}.value{align-items:start}.value .why{padding-top:4px}.value:first-child .why{padding-top:30px}}
+@media (max-width:900px){.value{grid-template-columns:1fr;gap:16px}}
 .discuss-link{align-self:flex-start;background:none;border:0;padding:0;font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;color:var(--n800)}
 
 /* flowchart */
@@ -186,8 +195,8 @@ section{padding:72px 0}
 /* drawer */
 .scrim{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:60;opacity:0;pointer-events:none;transition:opacity .2s}
 .scrim.open{opacity:1;pointer-events:auto}
-.drawer{position:fixed;top:0;right:0;height:100%;width:min(560px,100%);background:var(--n0);z-index:70;transform:translateX(100%);transition:transform .25s;display:flex;flex-direction:column;box-shadow:-12px 0 32px rgba(0,0,0,.15)}
-.drawer.open{transform:none}
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(560px,100%);background:var(--n0);z-index:70;transform:translateX(100%);transition:transform .25s;display:flex;flex-direction:column}
+.drawer.open{transform:none;box-shadow:-12px 0 32px rgba(0,0,0,.15)}
 .drawer header{padding:24px 24px 16px;border-bottom:1px solid var(--border);position:relative}
 .drawer header .close{position:absolute;top:16px;right:16px;width:40px;height:40px;border-radius:var(--r-md);border:1px solid var(--border);background:#fff;cursor:pointer;font-size:18px}
 .drawer .body{padding:24px;overflow-y:auto;display:flex;flex-direction:column;gap:24px}

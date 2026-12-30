@@ -6,19 +6,26 @@ window.AGILE_I18N.en = {
 
   ui: {
     "nav.aria": "Main navigation",
-    "nav.principles": "Principles",
+    "nav.principles": "What changes",
     "nav.cycle": "Cycle",
     "nav.flow": "Example sprint",
     "nav.discuss": "Discussion",
     "nav.lang": "Choose language",
 
     "hero.eyebrow": "Agile Next Generation · Open draft",
-    "hero.title": "Agile, when building is <em>cheap</em>.",
-    "hero.lead": "AI builds in hours what used to take a team weeks. That makes discovery matter even more: finding out first what customers need. And afterwards someone has to check the result and decide whether it stays.",
+    "hero.title": "Is the new agile an <em>Agile Waterfall</em>?",
+    "hero.lead": "With AI the old order is back: find out what customers need, write it down precisely, then build. Only now one pass takes days, not years.",
     "hero.cta1": "See an example sprint",
 
-    "pr.title": "Three additions to the Agile Manifesto",
-    "pr.try": "Try this:",
+    "pr.title": "What stood on the right in 2001 now carries the left",
+    "pr.lead": "Processes, documentation, contracts and plans used to be expensive. With AI they are quick to write. And without them, AI builds past the team.",
+    "pr.then": "Agile Manifesto, 2001",
+    "pr.now": "With AI",
+    "pr.over": "over",
+    "pr.carries": "carried by",
+    "wf.aria": "The flow as a waterfall: discovery, requirement, build, check, then start again",
+    "wf.steps": ["Discovery", "Requirement", "Build", "Check"],
+    "wf.loop": "start again after days",
     "pr.discuss": "Discuss this",
 
     "cy.title": "Scrum when AI does the building",
@@ -116,15 +123,14 @@ window.AGILE_I18N.en = {
   },
 
   principles: [
-    { title: "Count what you learned",
-      text: "Ten shipped features do not tell you whether any of them helps someone.",
-      tryit: "In your next review, give one number or one customer statement for each feature." },
-    { title: "Know how to test it, then build",
-      text: "Five pull requests in the morning are no use if three are still unchecked on Friday.",
-      tryit: "Before building, write down one sentence: “It works when …”" },
-    { title: "Discarding is allowed",
-      text: "Every feature needs maintenance, even if it only took an afternoon to build.",
-      tryit: "Find a feature hardly anyone uses and decide in the next sprint whether it stays." }
+    { left: "Individuals and interactions", right: "processes and tools", base: "Clear processes",
+      text: "When everyone builds with their own agents, it has to be clear who is working on what." },
+    { left: "Working software", right: "comprehensive documentation", base: "Living documentation",
+      text: "AI builds what it says there. If it is out of date, AI builds the wrong thing." },
+    { left: "Customer collaboration", right: "contract negotiation", base: "Clear agreements",
+      text: "Who is it for, why, how much is it worth to us, and how will we recognize success?" },
+    { left: "Responding to change", right: "following a plan", base: "Good plans",
+      text: "When the market changes, you rewrite the plan and AI builds again." }
   ],
 
   flow: {
@@ -296,9 +302,10 @@ window.AGILE_I18N.en = {
 
   topics: {
     allgemein: ["General", "Where do you get stuck since AI joined the building?"],
-    p1: ["Count what you learned", "How can you tell that a sprint was worth it?"],
-    p2: ["Know how to test it, then build", "Can you estimate the checking effort up front, or only once you see the result?"],
-    p3: ["Discarding is allowed", "Who in your team may delete a finished feature?"],
+    p1: ["Clear processes", "How do you keep people from building past each other with AI?"],
+    p2: ["Living documentation", "Who keeps the documentation up to date in your team?"],
+    p3: ["Clear agreements", "What do you need to settle with customers before AI builds?"],
+    p4: ["Good plans", "How precise does a requirement need to be, and when is it waterfall again?"],
     zyklus: ["The cycle", "Do you still need the sprint?"],
     flow: ["The example sprint", "What would go differently in your team?"]
   }
