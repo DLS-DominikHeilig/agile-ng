@@ -7,10 +7,11 @@ Ein offener Entwurf zum Mitdiskutieren, auf Deutsch und Englisch.
 
 ## Inhalt der Seite
 
-1. **Prinzipien:** drei Ergänzungen zum Agilen Manifest
-2. **Zyklus:** Scrum mit verschobenem Engpass, klickbares Diagramm
-3. **Flow zum Durchklicken:** ein Sprint des erfundenen Produkts *Belegbox* mit 9 Tickets, Tag für Tag abspielbar, jedes Ticket mit Wette, Definition of Proof, Prüfscheiben und Verlauf
-4. **Diskussion:** ein öffentlicher Thread pro Thema über GitHub Discussions (giscus), optional Inline-Kommentare über Hypothesis
+1. **Zyklus:** Scrum mit KI, klickbares Diagramm mit einer Frage ans Team pro Schritt
+2. **Zitat:** Steve Blank zum MVP
+3. **Prinzipien:** drei Ergänzungen zum Agilen Manifest, jede mit einem Schritt zum Ausprobieren
+4. **Beispiel-Sprint:** ein Sprint des erfundenen Produkts *Belegbox* mit 9 Tickets, Tag für Tag abspielbar
+5. **Diskussion:** Zitat von Roman Pichler und ein öffentlicher Thread pro Thema über GitHub Discussions (giscus), optional Inline-Kommentare über Hypothesis
 
 ## Aufbau
 
@@ -42,7 +43,7 @@ Die Seite erscheint dann unter `https://dls-dominikheilig.github.io/agile-ng/`.
 Alle Texte stehen in `lang/de.js` und `lang/en.js`, beide mit identischer Struktur.
 Wer einen Text ändert, ändert ihn am besten in beiden Dateien.
 
-Ticket-Notizen (`notes`) und Prüfscheiben (`slices`) gehören zu den Schritten und Prüfarten in `assets/app.js`.
+Ticket-Notizen (`notes`) und Teilschritte (`slices`) gehören zu den Schritten und Prüfarten in `assets/app.js`.
 Ihre Reihenfolge muss mit `steps` bzw. `slices` dort übereinstimmen.
 
 ## Neue Sprache hinzufügen

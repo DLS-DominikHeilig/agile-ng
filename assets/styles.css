@@ -51,12 +51,12 @@ h1,h2,h3{margin:0}
 .dot{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}
 
 /* sections */
-section{padding:96px 0}
+section{padding:72px 0}
 .dark{background:var(--n800);color:#fff;position:relative;overflow:hidden}
 .dots{background-image:radial-gradient(rgba(255,255,255,.12) 1.2px,transparent 1.3px);background-size:24px 24px}
 .dots-light{background-image:radial-gradient(var(--n100) 1.2px,transparent 1.3px);background-size:24px 24px}
 .subtle{background:var(--subtle)}
-.sec-head{max-width:760px;margin-bottom:48px}
+.sec-head{max-width:760px;margin-bottom:32px}
 .sec-head .eyebrow{color:var(--text2);margin-bottom:16px}
 .dark .sec-head .eyebrow{color:var(--tq)}
 .sec-head p{margin:16px 0 0}
@@ -72,25 +72,21 @@ section{padding:96px 0}
 @media (max-width:760px){.nav ul{display:none}}
 
 /* hero */
-.hero{padding:120px 0 112px}
+.hero{padding:96px 0 88px}
 .hero .eyebrow{color:var(--tq);margin-bottom:24px}
 .hero h1{max-width:900px}
 .hero h1 em{font-style:normal;color:var(--tq)}
 .hero .lead{max-width:680px;margin:24px 0 40px;color:rgba(255,255,255,.82)}
 .hero-actions{display:flex;gap:16px;flex-wrap:wrap}
-.hero-note{margin-top:56px;display:flex;gap:12px;flex-wrap:wrap;align-items:center;color:rgba(255,255,255,.7)}
 
 /* manifest */
 .manifest{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 @media (max-width:900px){.manifest{grid-template-columns:1fr}}
 .principle{background:var(--n0);border:1px solid var(--border);border-radius:var(--r-lg);padding:32px;display:flex;flex-direction:column;gap:16px;box-shadow:var(--shadow)}
-.principle .num{font-size:13px;font-weight:800;color:var(--text2)}
 .principle h3{font-size:26px;line-height:32px;font-weight:800;letter-spacing:-.6px}
-.principle h3 .over{display:block;font-weight:600;color:var(--text2);font-size:18px;line-height:26px;letter-spacing:0;margin-top:6px}
 .principle p{margin:0;color:var(--text2)}
-.principle .where{margin-top:auto;padding-top:16px;border-top:1px solid var(--border);display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.manifest-foot{margin-top:32px;color:var(--text2);font-style:italic;max-width:760px}
-.discuss-link{background:none;border:0;padding:0;font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;color:var(--n800)}
+.principle .try{background:#e3fffb;border-radius:var(--r-md);padding:14px 16px;margin-top:auto}
+.discuss-link{align-self:flex-start;background:none;border:0;padding:0;font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;color:var(--n800)}
 
 /* flowchart */
 .flow-card{background:var(--n0);border-radius:var(--r-lg);border:1px solid var(--border);padding:24px;box-shadow:var(--shadow)}
@@ -107,10 +103,30 @@ section{padding:96px 0}
 .flow-svg .node text{fill:var(--n800)}
 .flow-info{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;margin-top:24px;align-items:start}
 @media (max-width:760px){.flow-info{grid-template-columns:1fr}}
-.flow-info .panel{background:var(--subtle);border-radius:var(--r-lg);padding:24px}
 .kv{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:0}
 .kv dt{font-size:13px;font-weight:600;color:var(--text2)}
 .kv dd{margin:0}
+
+.flow-info h3,.flow-info p{margin:0}
+.flow-info p{margin-top:8px}
+.flow-info .ask{background:var(--yellow);border-radius:var(--r-lg);padding:16px 20px}
+.flow-info .ask .small{font-weight:600}
+.flow-info .ask p{font-size:20px;line-height:28px;font-weight:600;margin-top:4px}
+
+/* quotes */
+.quote{margin:0;max-width:960px}
+.quote blockquote{margin:0;font-size:34px;line-height:44px;font-weight:600;letter-spacing:-.8px}
+.quote blockquote::before{content:"„";color:var(--tq)}
+.quote blockquote::after{content:"“";color:var(--tq)}
+:lang(en) .quote blockquote::before{content:"“"}
+:lang(en) .quote blockquote::after{content:"”"}
+.quote figcaption{margin-top:20px;font-size:14px;color:rgba(255,255,255,.75)}
+.quote figcaption b{color:#fff}
+.quote-so{margin:32px 0 0;padding-left:20px;border-left:4px solid var(--tq);font-size:20px;line-height:30px;max-width:680px}
+.quote-sm{margin-bottom:40px}
+.quote-sm blockquote{font-size:24px;line-height:34px}
+.quote-sm figcaption{margin-top:12px}
+@media (max-width:760px){.quote blockquote{font-size:25px;line-height:34px}.quote-sm blockquote{font-size:20px;line-height:29px}}
 
 /* kanban */
 .player{display:flex;flex-wrap:wrap;gap:16px;align-items:center;background:var(--n800);color:#fff;border-radius:var(--r-lg);padding:16px 20px;margin-bottom:16px}

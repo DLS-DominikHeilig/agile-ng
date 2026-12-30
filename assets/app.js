@@ -100,10 +100,9 @@ function applyStatic() {
 function renderPrinciples() {
   $("#manifest").innerHTML = L().principles.map((p, i) => `
     <article class="principle">
-      <div class="num">0${i + 1}</div>
-      <h3>${esc(p.left)}<span class="over">${esc(u("pr.over"))} ${esc(p.right)}</span></h3>
+      <h3>${esc(p.title)}</h3>
       <p>${esc(p.text)}</p>
-      <div class="where"><span class="small muted">${esc(u("pr.where"))}</span>${p.where.map(w => `<span class="tag tag-line">${esc(w)}</span>`).join("")}</div>
+      <div class="try"><b>${esc(u("pr.try"))}</b> ${esc(p.tryit)}</div>
       <button class="discuss-link" data-topic="${PRINCIPLE_IDS[i]}">${esc(u("pr.discuss"))}</button>
     </article>`).join("");
 }
@@ -132,15 +131,13 @@ function renderFlow() {
       ${n.sub ? `<text x="${x + w / 2}" y="${y + h / 2 + 18}" font-size="12.5" text-anchor="middle" fill="#4f4f4f">${esc(n.sub)}</text>` : ""}</g>`;
   }
   $("#flowsvg").innerHTML = s;
-  $("#cychanges").innerHTML = L().cycleChanges.map(([a, b]) => `<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join("");
   showFlow(flowKey);
 }
 function showFlow(k) {
   flowKey = k; const f = L().flow[k];
   document.querySelectorAll("#flowsvg .node").forEach(n => n.classList.toggle("active", n.dataset.k === k));
-  $("#flowpanel").innerHTML = `<div class="small muted">${esc(u("cy.replaces"))} ${esc(f.was)}</div>
-    <div class="h3" style="margin:4px 0 8px">${esc(f.t)}</div><p style="margin:0 0 16px">${esc(f.d)}</p>
-    <dl class="kv"><dt>${esc(u("cy.estimated"))}</dt><dd>${esc(f.est)}</dd><dt>${esc(u("cy.output"))}</dt><dd>${esc(f.out)}</dd></dl>`;
+  $("#flowpanel").innerHTML = `<div><h3 class="h3">${esc(f.t)}</h3><p>${esc(f.d)}</p></div>
+    <div class="ask"><div class="small">${esc(u("cy.ask"))}</div><p>${esc(f.ask)}</p></div>`;
 }
 $("#flowsvg").addEventListener("click", e => { const n = e.target.closest(".node"); if (n) showFlow(n.dataset.k); });
 $("#flowsvg").addEventListener("keydown", e => { const n = e.target.closest(".node");
@@ -166,7 +163,7 @@ function renderLegend() {
 }
 function chipsFor(t, stage) {
   const c = [];
-  if ((stage === "discovery" || t.type === "experiment") && t.appetite && stage !== "learn") c.push(`<span class="tag tag-yellow">Appetite ${t.appetite}</span>`);
+  if ((stage === "discovery" || t.type === "experiment") && t.appetite && stage !== "learn") c.push(`<span class="tag tag-yellow">${esc(u("fl.budget", { s: t.appetite }))}</span>`);
   if (stage === "verify" && t.rp) c.push(`<span class="tag tag-dark">${t.rp} RP</span>`);
   if (stage === "build") c.push(`<span class="tag tag-line">${esc(u("fl.noPoints"))}</span>`);
   if (stage === "learn" && t.decision) c.push(`<span class="tag ${t.decision === "verwerfen" ? "tag-red" : "tag-tq"}">${esc(L().decisions[t.decision])}</span>`);
@@ -251,7 +248,7 @@ function openTicket(id, refresh) {
     <h3 class="h2" id="dr-title" style="margin:6px 48px 12px 0">${esc(x.title)}</h3>
     <div style="display:flex;gap:8px;flex-wrap:wrap">
       <span class="tag tag-line">${esc(u("dr.onDay", { d: day }))} ${esc(stageName)}</span>
-      ${t.appetite ? `<span class="tag tag-yellow">Appetite ${t.appetite}</span>` : ""}
+      ${t.appetite ? `<span class="tag tag-yellow">${esc(u("fl.budget", { s: t.appetite }))}</span>` : ""}
       ${t.rp ? `<span class="tag tag-dark">${esc(u("dr.budget", { n: t.rp }))}</span>` : ""}
       ${t.ki ? `<span class="tag tag-blue">${esc(u("dr.ki"))}</span>` : ""}</div>`;
   const h = k => `<h4>${esc(u(k))}</h4>`;
