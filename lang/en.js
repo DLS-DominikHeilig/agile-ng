@@ -22,7 +22,7 @@ window.AGILE_I18N.en = {
     "pr.then": "Agile Manifesto, 2001",
     "pr.now": "With AI",
     "pr.over": "over",
-    "pr.carries": "carried by",
+    "pr.carries": "Foundation",
     "wf.aria": "The flow as a waterfall: discovery, requirement, build, check, then start again",
     "wf.steps": ["Discovery", "Requirement", "Build", "Check"],
     "wf.loop": "start again after days",
@@ -129,8 +129,8 @@ window.AGILE_I18N.en = {
       text: "AI builds what it says there. If it is out of date, AI builds the wrong thing." },
     { left: "Customer collaboration", right: "contract negotiation", base: "Clear agreements",
       text: "Who is it for, why, how much is it worth to us, and how will we recognize success?" },
-    { left: "Responding to change", right: "following a plan", base: "Good plans",
-      text: "When the market changes, you rewrite the plan and AI builds again." }
+    { left: "Responding to change", right: "following a plan", base: "Clear direction",
+      text: "AI models, laws, technology and markets keep changing. If you know your direction, you know which changes matter." }
   ],
 
   flow: {
@@ -301,11 +301,11 @@ window.AGILE_I18N.en = {
   },
 
   topics: {
-    allgemein: ["General", "Where do you get stuck since AI joined the building?"],
+    allgemein: ["General", "How precise does a requirement need to be, and when is it waterfall again?"],
     p1: ["Clear processes", "How do you keep people from building past each other with AI?"],
     p2: ["Living documentation", "Who keeps the documentation up to date in your team?"],
     p3: ["Clear agreements", "What do you need to settle with customers before AI builds?"],
-    p4: ["Good plans", "How precise does a requirement need to be, and when is it waterfall again?"],
+    p4: ["Clear direction", "Which change did you last ignore on purpose?"],
     zyklus: ["The cycle", "Do you still need the sprint?"],
     flow: ["The example sprint", "What would go differently in your team?"]
   }

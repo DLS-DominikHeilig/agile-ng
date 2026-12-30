@@ -24,7 +24,7 @@ window.AGILE_I18N.de = {
     "pr.then": "Agiles Manifest, 2001",
     "pr.now": "Mit KI",
     "pr.over": "mehr als",
-    "pr.carries": "getragen von",
+    "pr.carries": "Fundament",
     "wf.aria": "Ablauf als Wasserfall: Discovery, Anforderung, Build, Prüfen, danach von vorn",
     "wf.steps": ["Discovery", "Anforderung", "Build", "Prüfen"],
     "wf.loop": "nach Tagen von vorn",
@@ -131,8 +131,8 @@ window.AGILE_I18N.de = {
       text: "Die KI baut nach dem, was dort steht. Ist es veraltet, baut sie das Falsche." },
     { left: "Zusammenarbeit mit dem Kunden", right: "Vertragsverhandlung", base: "Klare Vereinbarungen",
       text: "Für wen, warum, wie viel ist es uns wert und woran erkennen wir Erfolg?" },
-    { left: "Reagieren auf Veränderung", right: "das Befolgen eines Plans", base: "Gute Pläne",
-      text: "Ändert sich der Markt, schreibt ihr den Plan um und die KI baut neu." }
+    { left: "Reagieren auf Veränderung", right: "das Befolgen eines Plans", base: "Klare Richtung",
+      text: "KI-Modelle, Gesetze, Technik und Markt ändern sich ständig. Wer seine Richtung kennt, weiß, was davon wichtig ist." }
   ],
 
   flow: {
@@ -303,11 +303,11 @@ window.AGILE_I18N.de = {
   },
 
   topics: {
-    allgemein: ["Allgemein", "Wo hakt es bei euch, seit die KI mitbaut?"],
+    allgemein: ["Allgemein", "Wie genau muss eine Anforderung sein, und ab wann ist es wieder Wasserfall?"],
     p1: ["Klare Prozesse", "Wie verhindert ihr, dass ihr mit KI aneinander vorbeibaut?"],
     p2: ["Lebende Dokumentation", "Wer hält bei euch die Dokumentation aktuell?"],
     p3: ["Klare Vereinbarungen", "Was müsst ihr mit Kund:innen klären, bevor die KI baut?"],
-    p4: ["Gute Pläne", "Wie genau muss eine Anforderung sein, und ab wann ist es wieder Wasserfall?"],
+    p4: ["Klare Richtung", "Welche Veränderung habt ihr zuletzt bewusst ignoriert?"],
     zyklus: ["Der Zyklus", "Braucht ihr den Sprint noch?"],
     flow: ["Der Beispiel-Sprint", "Was würde in eurem Team anders laufen?"]
   }
