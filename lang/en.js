@@ -31,7 +31,7 @@ window.AGILE_I18N.en = {
     "pr.more": "Further reading:",
     "pr.discuss": "Discuss this",
 
-    "aco.title": "What agile can learn from ACO",
+    "aco.title": "Can agile learn from ants?",
     "aco.lead": "Computer science has studied since the 90s how many agents find good solutions without central control: Ant Colony Optimization, or ACO.",
     "aco.algo": "In the algorithm",
     "aco.agile": "In the team",
