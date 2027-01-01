@@ -16,15 +16,11 @@ const LANGS = Object.keys(window.AGILE_I18N);
 const PRINCIPLE_IDS = ["p1", "p2", "p3", "p4"];
 const TOPIC_IDS = ["allgemein", "p1", "p2", "p3", "p4", "zyklus"];
 
-const FLOW_NODES = [
-  ["backlog", 30, 150, 150, 84], ["planning", 240, 150, 150, 84], ["build", 430, 150, 150, 84],
-  ["verify", 620, 150, 150, 84], ["review", 810, 150, 150, 84], ["retro", 1000, 150, 150, 84],
-  ["next", 565, 350, 170, 52]
-];
+const FLOW_NODES = ["discovery", "goals", "build", "review", "increment"];
 
 /* ===== Zustand ===== */
 let lang = detectLang();
-let flowKey = "planning", topic = "allgemein", hypoOn = false;
+let flowKey = "discovery", topic = "allgemein", hypoOn = false;
 
 /* ===== Hilfen ===== */
 const $ = s => document.querySelector(s);
@@ -104,25 +100,20 @@ function renderAco() {
 function renderFlow() {
   const F = L().flow;
   let s = `<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker></defs>`;
-  s += `<rect x="205" y="40" width="985" height="250" rx="16" fill="#ffffff" stroke="#b2b2b2" stroke-dasharray="6 6"/>`;
-  s += `<text x="225" y="70" font-size="14" font-weight="800" fill="#4f4f4f">${esc(u("cy.sprint"))}</text>`;
-  const pill = (cx, y, txt, bg, fg) => { const w = Math.max(96, txt.length * 8 + 24);
-    return `<rect x="${cx - w / 2}" y="${y}" width="${w}" height="24" rx="12" fill="${bg}"/><text x="${cx}" y="${y + 16.5}" font-size="12.5" font-weight="700" text-anchor="middle" fill="${fg}">${esc(txt)}</text>`; };
-  s += pill(105, 112, u("cy.pillAppetite"), "#ffc942", "#222");
-  s += pill(505, 112, u("cy.pillNone"), "#e8e8e8", "#4f4f4f");
-  s += pill(695, 112, u("cy.pillRP"), "#222", "#fff");
-  const cy = 192, ar = (x1, x2, both) => `<line x1="${x1}" y1="${cy}" x2="${x2}" y2="${cy}" stroke="#222" stroke-width="2" marker-end="url(#ar)" ${both ? 'marker-start="url(#ar)"' : ""}/>`;
-  s += ar(180, 238) + ar(390, 428) + ar(582, 618, true) + ar(772, 808) + ar(962, 998);
-  s += `<path d="M1075 234 V375 H737" fill="none" stroke="#222" stroke-width="2" marker-end="url(#ar)"/>`;
-  s += `<path d="M563 375 H315 V236" fill="none" stroke="#222" stroke-width="2" marker-end="url(#ar)"/>`;
-  s += `<text x="600" y="262" font-size="13" text-anchor="middle" fill="#4f4f4f">${esc(u("cy.flowcheck"))}</text>`;
-  for (const [k, x, y, w, h] of FLOW_NODES) {
-    const n = F[k];
+  const w = 190, h = 84, gap = 57, top = 50, cy = top + h / 2, x0 = i => 11 + i * (w + gap), mid = i => x0(i) + w / 2, last = FLOW_NODES.length - 1;
+  const line = d => `<path d="${d}" fill="none" stroke="#222" stroke-width="2" marker-end="url(#ar)"/>`;
+  // Appetite Points stehen am Anfang, Build und Review gehen hin und her.
+  s += `<rect x="${mid(0) - 72}" y="12" width="144" height="26" rx="13" fill="#ffc942"/><text x="${mid(0)}" y="30" font-size="14" font-weight="700" text-anchor="middle" fill="#222">${esc(u("cy.pillAppetite"))}</text>`;
+  for (let i = 0; i < last; i++) s += `<line x1="${x0(i) + w + 3}" y1="${cy}" x2="${x0(i + 1) - 3}" y2="${cy}" stroke="#222" stroke-width="2" marker-end="url(#ar)" ${FLOW_NODES[i] === "build" ? 'marker-start="url(#ar)"' : ""}/>`;
+  s += line(`M${mid(last)} ${top + h} V200 H${mid(0)} V${top + h + 4}`);
+  s += `<text x="600" y="190" font-size="15" font-weight="700" text-anchor="middle" fill="#222">${esc(u("cy.loop"))}</text>`;
+  FLOW_NODES.forEach((k, i) => {
+    const n = F[k], x = x0(i);
     s += `<g class="node${k === flowKey ? " active" : ""}" data-k="${k}" tabindex="0" role="button" aria-label="${esc(n.t)}">
-      <rect class="box" x="${x}" y="${y}" width="${w}" height="${h}" rx="12"/>
-      <text x="${x + w / 2}" y="${y + (n.sub ? h / 2 - 2 : h / 2 + 6)}" font-size="16" font-weight="800" text-anchor="middle">${esc(n.t)}</text>
-      ${n.sub ? `<text x="${x + w / 2}" y="${y + h / 2 + 18}" font-size="12.5" text-anchor="middle" fill="#4f4f4f">${esc(n.sub)}</text>` : ""}</g>`;
-  }
+      <rect class="box" x="${x}" y="${top}" width="${w}" height="${h}" rx="12"/>
+      <text x="${mid(i)}" y="${cy - 3}" font-size="18" font-weight="800" text-anchor="middle">${esc(n.t)}</text>
+      <text x="${mid(i)}" y="${cy + 20}" font-size="14" text-anchor="middle">${esc(n.sub)}</text></g>`;
+  });
   $("#flowsvg").innerHTML = s;
   showFlow(flowKey);
 }

@@ -9,7 +9,7 @@ Ein offener Entwurf zum Mitdiskutieren, auf Deutsch und Englisch.
 
 1. **Was sich ändert:** die vier Werte des Agilen Manifests, 2001 und mit KI
 2. **ACO:** was Agile von Ant Colony Optimization lernen kann, und wo der Vergleich aufhört
-3. **Zyklus:** Scrum mit KI, klickbares Diagramm mit einer Frage ans Team pro Schritt
+3. **Zyklus:** ein Durchlauf von Discovery bis Increment, klickbares Diagramm mit einer Frage ans Team pro Schritt
 4. **Diskussion:** Zitat von Roman Pichler und ein öffentlicher Thread pro Thema über GitHub Discussions (giscus), optional Inline-Kommentare über Hypothesis
 
 ## Aufbau
