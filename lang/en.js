@@ -25,9 +25,9 @@ window.AGILE_I18N.en = {
     "pr.now": "With AI",
     "pr.over": "over",
     "pr.carries": "Foundation",
-    "wf.aria": "The flow as a waterfall: discovery, outcome and evals, build, check, then start again",
-    "wf.steps": ["Discovery", "Outcome & evals", "Build", "Check"],
-    "wf.loop": ["start again after days,", "several in parallel"],
+    "wf.aria": "The flow as a waterfall: discovery, goals, build, review, then start again",
+    "wf.steps": ["Discovery", "Goals", "Build", "Review"],
+    "wf.loop": ["start again after days"],
     "pr.more": "Further reading:",
     "pr.discuss": "Discuss this",
 
@@ -129,9 +129,9 @@ window.AGILE_I18N.en = {
 
   aco: [
     { title: "Only the full path counts", algo: "A trail is laid only after the complete path. The better the result, the stronger the trail.",
-      agile: "Judge after the full pass, by the outcome. What worked goes into the docs." },
+      agile: "Judge only after the full pass, and by the goal. What worked goes into the docs." },
     { title: "Many search at once", algo: "Many simple agents try different paths, and some always deviate.",
-      agile: "Let agents build two or three variants. Evals filter them, you check the best one." },
+      agile: "Let agents build two or three variants. Tests filter them, you check the best one." },
     { title: "Old trails fade", algo: "Paths nobody uses any more lose weight.",
       agile: "Whatever nobody confirms in the docs any more, you check again or delete." }
   ],
@@ -141,8 +141,8 @@ window.AGILE_I18N.en = {
     backlog: { t: "Backlog", sub: "with discovery",
       d: "This holds assumptions that you test in discovery before anything is built. You keep checking the strategy too: anything that no longer fits the product goal goes out.",
       ask: "How much time is the answer worth to us?" },
-    planning: { t: "Planning", sub: "outcome & evals",
-      d: "For each ticket you define one shared outcome and the evals, meaning the tests you check the result against. You estimate the checking effort in Review Points.",
+    planning: { t: "Planning", sub: "set goals",
+      d: "For each ticket you set one shared goal: what should change for users? Add the tests you check the result against, called evals for AI features. You estimate the checking effort in Review Points.",
       ask: "How will we know that it works?" },
     build: { t: "Build", sub: "AI builds",
       d: "The AI builds in small steps, the developers decide on the technology. When checking piles up, you start nothing new.",

@@ -27,9 +27,9 @@ window.AGILE_I18N.de = {
     "pr.now": "Mit KI",
     "pr.over": "mehr als",
     "pr.carries": "Fundament",
-    "wf.aria": "Ablauf als Wasserfall: Discovery, Outcome und Evals, Build, Prüfen, danach von vorn",
-    "wf.steps": ["Discovery", "Outcome & Evals", "Build", "Prüfen"],
-    "wf.loop": ["nach Tagen von vorn,", "mehrere parallel"],
+    "wf.aria": "Ablauf als Wasserfall: Discovery, Goals, Build, Review, danach von vorn",
+    "wf.steps": ["Discovery", "Goals", "Build", "Review"],
+    "wf.loop": ["nach Tagen von vorn"],
     "pr.more": "Zum Weiterlesen (Englisch):",
     "pr.discuss": "Dazu diskutieren",
 
@@ -131,9 +131,9 @@ window.AGILE_I18N.de = {
 
   aco: [
     { title: "Erst der ganze Weg zählt", algo: "Eine Spur entsteht erst nach dem kompletten Weg. Je besser das Ergebnis, desto stärker die Spur.",
-      agile: "Bewertet nach dem ganzen Durchlauf und am Outcome. Was funktioniert hat, kommt in die Doku." },
+      agile: "Bewertet erst nach dem ganzen Durchlauf, und zwar am Ziel. Was funktioniert hat, kommt in die Doku." },
     { title: "Viele suchen gleichzeitig", algo: "Viele einfache Agenten probieren verschiedene Wege, und manche weichen immer ab.",
-      agile: "Lasst Agenten zwei bis drei Varianten bauen. Evals sortieren aus, ihr prüft die beste." },
+      agile: "Lasst Agenten zwei bis drei Varianten bauen. Tests sortieren aus, ihr prüft die beste." },
     { title: "Alte Spuren verblassen", algo: "Wege, die niemand mehr nutzt, verlieren an Gewicht.",
       agile: "Was in der Doku niemand mehr bestätigt, prüft ihr neu oder löscht es." }
   ],
@@ -143,8 +143,8 @@ window.AGILE_I18N.de = {
     backlog: { t: "Backlog", sub: "mit Discovery",
       d: "Hier stehen Annahmen, die ihr in der Discovery testet, bevor gebaut wird. Die Strategie prüft ihr laufend mit: Was nicht mehr zum Produktziel passt, fliegt raus.",
       ask: "Wie viel Zeit ist uns die Antwort wert?" },
-    planning: { t: "Planning", sub: "Outcome & Evals",
-      d: "Pro Ticket legt ihr ein gemeinsames Outcome fest und die Evals, also die Tests, an denen ihr das Ergebnis prüft. Den Aufwand fürs Prüfen schätzt ihr in Review Points.",
+    planning: { t: "Planning", sub: "Goals festlegen",
+      d: "Pro Ticket legt ihr ein gemeinsames Ziel fest: Was soll sich für die Nutzer:innen ändern? Dazu kommen die Tests, an denen ihr das Ergebnis prüft, bei KI-Funktionen Evals genannt. Den Prüfaufwand schätzt ihr in Review Points.",
       ask: "Woran erkennen wir, dass es funktioniert?" },
     build: { t: "Build", sub: "KI baut",
       d: "Die KI baut in kleinen Teilschritten, die Devs entscheiden über die Technik. Wenn sich die Prüfung staut, fangt ihr nichts Neues an.",
