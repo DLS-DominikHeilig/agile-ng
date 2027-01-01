@@ -21,7 +21,7 @@ window.AGILE_I18N.de = {
     "hero.cta2": "Mitdiskutieren",
     "hero.cta1": "Beispiel-Sprint ansehen",
 
-    "pr.title": "Die vier Werte brauchen ein neues Fundament",
+    "pr.title": "Die agilen Werte brauchen ein neues Fundament",
     "pr.lead": "Die KI baut schnell, aber sie fragt nicht nach. Was sie wissen muss, müsst ihr vorher klären und aufschreiben.",
     "pr.then": "Agiles Manifest, 2001",
     "pr.now": "Mit KI",

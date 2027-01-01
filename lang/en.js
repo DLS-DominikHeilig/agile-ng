@@ -19,7 +19,7 @@ window.AGILE_I18N.en = {
     "hero.cta2": "Join the discussion",
     "hero.cta1": "See an example sprint",
 
-    "pr.title": "The four values need a new foundation",
+    "pr.title": "The agile values need a new foundation",
     "pr.lead": "AI builds fast, but it does not ask questions. Whatever it needs to know, you have to settle and write down first.",
     "pr.then": "Agile Manifesto, 2001",
     "pr.now": "With AI",
