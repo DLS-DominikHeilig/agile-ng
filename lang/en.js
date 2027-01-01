@@ -64,8 +64,8 @@ window.AGILE_I18N.en = {
       text: "The board and the docs are your shared trails: everyone sees who is working on what, and with which agent." },
     { left: "Working software", right: "comprehensive documentation", base: "Living documentation",
       text: "Agents keep it up to date, you check the changes and throw out what is outdated. That gives AI the context it needs to build." },
-    { left: "Customer collaboration", right: "contract negotiation", now: "Stakeholder collaboration", base: "Discovery with appetite",
-      text: "You talk to users, clients and experts. Requests, analytics, the market and your own ideas keep flowing in. Then you decide how much it is worth to you: your appetite." },
+    { left: "Customer collaboration", right: "contract negotiation", now: "Stakeholder collaboration", base: "Discovery with Appetite Points",
+      text: "You talk to users, clients and experts. Requests, analytics, the market and your own ideas keep flowing in. Then you estimate in Appetite Points how much it is worth to you." },
     { left: "Responding to change", right: "following a plan", base: "Knowing your room to move",
       text: "This stays and matters even more, because AI models, laws and markets keep changing. How far can you change within your own context, and when do you have to go beyond it?" }
   ],
@@ -108,7 +108,7 @@ window.AGILE_I18N.en = {
     allgemein: ["General", "How much longer does classic agile make sense when agents build with us?"],
     p1: ["A few clear processes", "How do you keep people from building past each other with AI?"],
     p2: ["Living documentation", "Who in your team checks what agents write into the documentation?"],
-    p3: ["Discovery with appetite", "How do you decide how much an idea is worth to you?"],
+    p3: ["Discovery with Appetite Points", "How do you decide how much an idea is worth to you?"],
     p4: ["Knowing your room to move", "Which change did you last ignore on purpose?"],
     zyklus: ["The cycle", "Building never stops. Do you still need the sprint as a shared rhythm?"]
   }

@@ -66,8 +66,8 @@ window.AGILE_I18N.de = {
       text: "Board und Doku sind eure gemeinsamen Spuren: Alle sehen, wer mit welchem Agenten woran arbeitet." },
     { left: "Funktionierende Software", right: "umfassende Dokumentation", base: "Lebende Dokumentation",
       text: "Agenten halten sie aktuell, ihr prüft die Änderungen und werft Veraltetes raus. So hat die KI den Kontext, den sie zum Bauen braucht." },
-    { left: "Zusammenarbeit mit dem Kunden", right: "Vertragsverhandlung", now: "Zusammenarbeit mit Stakeholdern", base: "Discovery mit Appetite",
-      text: "Ihr sprecht mit Nutzer:innen, Auftraggeber:innen und Expert:innen. Anfragen, Analytics, Markt und eigene Ideen fließen laufend dazu. Dann entscheidet ihr, wie viel es euch wert ist: euer Appetite." },
+    { left: "Zusammenarbeit mit dem Kunden", right: "Vertragsverhandlung", now: "Zusammenarbeit mit Stakeholdern", base: "Discovery mit Appetite Points",
+      text: "Ihr sprecht mit Nutzer:innen, Auftraggeber:innen und Expert:innen. Anfragen, Analytics, Markt und eigene Ideen fließen laufend dazu. Dann schätzt ihr in Appetite Points, wie viel es euch wert ist." },
     { left: "Reagieren auf Veränderung", right: "das Befolgen eines Plans", base: "Den eigenen Spielraum kennen",
       text: "Das bleibt und wird noch wichtiger, denn KI-Modelle, Gesetze und Markt ändern sich ständig. Wie weit könnt ihr euch im eigenen Umfeld verändern, und wann müsst ihr darüber hinaus?" }
   ],
@@ -110,7 +110,7 @@ window.AGILE_I18N.de = {
     allgemein: ["Allgemein", "Wie lange ergibt klassisches Agile noch Sinn, wenn Agenten mitbauen?"],
     p1: ["Wenige klare Prozesse", "Wie verhindert ihr, dass ihr mit KI aneinander vorbeibaut?"],
     p2: ["Lebende Dokumentation", "Wer prüft bei euch, was Agenten in die Dokumentation schreiben?"],
-    p3: ["Discovery mit Appetite", "Wie entscheidet ihr, wie viel euch eine Idee wert ist?"],
+    p3: ["Discovery mit Appetite Points", "Wie entscheidet ihr, wie viel euch eine Idee wert ist?"],
     p4: ["Den eigenen Spielraum kennen", "Welche Veränderung habt ihr zuletzt bewusst ignoriert?"],
     zyklus: ["Der Zyklus", "Gebaut wird laufend. Braucht ihr den Sprint noch als gemeinsamen Takt?"]
   }
