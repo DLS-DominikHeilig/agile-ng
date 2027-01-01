@@ -25,9 +25,9 @@ window.AGILE_I18N.en = {
     "pr.now": "With AI",
     "pr.over": "over",
     "pr.carries": "Foundation",
-    "wf.aria": "The flow as a waterfall: discovery, goals, build, review, then start again",
+    "wf.aria": "The flow as a waterfall: discovery, goals, build, review. The review leads to the increment, then it starts again",
     "wf.steps": ["Discovery", "Goals", "Build", "Review"],
-    "wf.loop": ["start again after days"],
+    "wf.increment": "Increment",
     "pr.more": "Further reading:",
     "pr.discuss": "Discuss this",
 

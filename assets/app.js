@@ -107,8 +107,10 @@ function renderWaterfall() {
     if (i < steps.length - 1) s += `<path d="M${x + w} ${y + h / 2} H${x + w + 34} V${y + dy - 4}" fill="none" stroke="#fff" stroke-width="2" marker-end="url(#wfa)"/>`;
   });
   const lx = 10 + (steps.length - 1) * dx, ly = 10 + (steps.length - 1) * dy + h / 2;
-  s += `<path d="M${lx} ${ly} H50 V${10 + h + 4}" fill="none" stroke="#00f3da" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#wfl)"/>`;
-  u("wf.loop").forEach((t, i) => { s += `<text x="62" y="${ly + 24 + i * 20}" font-size="15" font-weight="600" fill="#00f3da">${esc(t)}</text>`; });
+  // Review legt das Increment seitlich ab, von dort geht es zurück in die Discovery.
+  s += `<path d="M${lx} ${ly} H${10 + w + 5}" fill="none" stroke="#00f3da" stroke-width="2.5" marker-end="url(#wfl)"/>
+    <rect x="10" y="${ly - h / 2}" width="${w}" height="${h}" rx="12" fill="#00f3da"/><text x="${10 + w / 2}" y="${ly + 6}" text-anchor="middle" font-size="17" font-weight="800" fill="#222">${esc(u("wf.increment"))}</text>
+    <path d="M50 ${ly - h / 2} V${10 + h + 4}" fill="none" stroke="#00f3da" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#wfl)"/>`;
   $("#wfsvg").innerHTML = s; $("#wfsvg").setAttribute("aria-label", u("wf.aria"));
 }
 

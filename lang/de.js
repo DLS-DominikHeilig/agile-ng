@@ -27,9 +27,9 @@ window.AGILE_I18N.de = {
     "pr.now": "Mit KI",
     "pr.over": "mehr als",
     "pr.carries": "Fundament",
-    "wf.aria": "Ablauf als Wasserfall: Discovery, Goals, Build, Review, danach von vorn",
+    "wf.aria": "Ablauf als Wasserfall: Discovery, Goals, Build, Review. Aus dem Review entsteht das Increment, danach geht es von vorn los",
     "wf.steps": ["Discovery", "Goals", "Build", "Review"],
-    "wf.loop": ["nach Tagen von vorn"],
+    "wf.increment": "Increment",
     "pr.more": "Zum Weiterlesen (Englisch):",
     "pr.discuss": "Dazu diskutieren",
 
