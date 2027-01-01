@@ -43,7 +43,7 @@ window.AGILE_I18N.en = {
     "cy.aria": "Cycle diagram",
     "cy.sprint": "SPRINT · 1 TO 2 WEEKS",
     "cy.flowcheck": "Daily: what is waiting to be checked?",
-    "cy.pillAppetite": "Appetite",
+    "cy.pillAppetite": "Appetite Points",
     "cy.pillNone": "no points",
     "cy.pillRP": "Review Points",
 

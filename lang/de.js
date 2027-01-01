@@ -45,7 +45,7 @@ window.AGILE_I18N.de = {
     "cy.aria": "Zyklus-Diagramm",
     "cy.sprint": "SPRINT · 1 BIS 2 WOCHEN",
     "cy.flowcheck": "Daily: Was wartet auf Prüfung?",
-    "cy.pillAppetite": "Appetite",
+    "cy.pillAppetite": "Appetite Points",
     "cy.pillNone": "keine Punkte",
     "cy.pillRP": "Review Points",
 
