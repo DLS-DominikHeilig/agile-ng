@@ -10,15 +10,14 @@ Ein offener Entwurf zum Mitdiskutieren, auf Deutsch und Englisch.
 1. **Was sich ändert:** die vier Werte des Agilen Manifests, 2001 und mit KI
 2. **ACO:** was Agile von Ant Colony Optimization lernen kann, und wo der Vergleich aufhört
 3. **Zyklus:** Scrum mit KI, klickbares Diagramm mit einer Frage ans Team pro Schritt
-4. **Beispiel-Sprint:** ein Sprint des erfundenen Produkts *Belegbox* mit 9 Tickets, Tag für Tag abspielbar
-5. **Diskussion:** Zitat von Roman Pichler und ein öffentlicher Thread pro Thema über GitHub Discussions (giscus), optional Inline-Kommentare über Hypothesis
+4. **Diskussion:** Zitat von Roman Pichler und ein öffentlicher Thread pro Thema über GitHub Discussions (giscus), optional Inline-Kommentare über Hypothesis
 
 ## Aufbau
 
 ```
 index.html          Gerüst der Seite, keine Texte
 assets/styles.css   Gestaltung nach dem DL Design Guide (Manrope, Türkis, Gelb/Rot/Blau)
-assets/app.js       Logik, Ticket-Daten (Tage, Spalten, Punkte), Konfiguration der Kommentare
+assets/app.js       Logik der Grafiken, Konfiguration der Kommentare
 assets/fonts/       Manrope, lokal eingebunden (SIL Open Font License)
 lang/de.js          alle deutschen Texte
 lang/en.js          alle englischen Texte
@@ -43,9 +42,6 @@ Die Seite erscheint dann unter `https://dls-dominikheilig.github.io/agile-ng/`.
 Alle Texte stehen in `lang/de.js` und `lang/en.js`, beide mit identischer Struktur.
 Wer einen Text ändert, ändert ihn am besten in beiden Dateien.
 
-Ticket-Notizen (`notes`) und Teilschritte (`slices`) gehören zu den Schritten und Prüfarten in `assets/app.js`.
-Ihre Reihenfolge muss mit `steps` bzw. `slices` dort übereinstimmen.
-
 ## Neue Sprache hinzufügen
 
 1. `lang/en.js` kopieren, z. B. nach `lang/fr.js`
@@ -67,7 +63,3 @@ Jedes Thema bekommt dann einen eigenen Thread (`agile-ng/<thema>`), gemeinsam f�
 Kommentieren setzt ein GitHub-Konto voraus. Moderiert wird direkt in den GitHub Discussions.
 
 **Inline-Kommentare:** Der Button „Inline-Kommentare einschalten“ lädt die Annotations-Leiste von Hypothesis (hypothes.is). Sie wird erst nach dem Klick geladen.
-
-## Hinweis
-
-Belegbox und alle Tickets sind erfunden und dienen nur der Veranschaulichung.

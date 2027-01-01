@@ -5,7 +5,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 rx=%224%22 fill=%22%2300f3da%22/%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Agile Next Generation</title>
-<meta name="claude:search" content="Zweisprachige Diskussionsseite (Deutsch/Englisch): Wie agil bleibt Agile, wenn Menschen und KI zusammen bauen? Zeigt einen agilen Wasserfall, die vier Werte des Agilen Manifests mit neuem Fundament, drei Ideen aus der Ant Colony Optimization (ACO), ein klickbares Zyklus-Diagramm und ein Kanban-Board mit erfundenem Beispielsprint. Dunkle Flächen, Türkis als Akzent, Manrope-Schrift.">
+<meta name="claude:search" content="Zweisprachige Diskussionsseite (Deutsch/Englisch): Wie agil bleibt Agile, wenn Menschen und KI zusammen bauen? Zeigt einen agilen Wasserfall, die vier Werte des Agilen Manifests mit neuem Fundament, drei Ideen aus der Ant Colony Optimization (ACO) und ein klickbares Zyklus-Diagramm. Dunkle Flächen, Türkis als Akzent, Manrope-Schrift.">
 <meta name="description" content="Wie agil bleibt Agile wirklich, wenn Menschen und KI zusammen bauen und sich Bottlenecks verschieben? / How agile does agile really stay when people and AI build together?">
 <link rel="stylesheet" href="assets/styles.css">
 </head>
@@ -17,7 +17,6 @@
     <ul>
       <li><a href="#prinzipien" data-i18n="nav.principles"></a></li>
       <li><a href="#zyklus" data-i18n="nav.cycle"></a></li>
-      <li><a href="#flow" data-i18n="nav.flow"></a></li>
       <li><a href="#diskussion" data-i18n="nav.discuss"></a></li>
     </ul>
     <div class="lang" id="langswitch" role="group" data-i18n-aria="nav.lang"></div>
@@ -33,7 +32,6 @@
     <p class="thesis" data-i18n="hero.thesis"></p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="#diskussion" data-i18n="hero.cta2"></a>
-      <a class="btn btn-secondary" href="#flow" data-i18n="hero.cta1"></a>
     </div>
    </div>
    <svg class="wf" id="wfsvg" viewBox="0 0 450 345" role="img"></svg>
@@ -79,37 +77,6 @@
   </div>
 </section>
 
-<section id="flow">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2 class="h1" data-i18n="fl.title"></h2>
-      <p class="lead muted" data-i18n="fl.lead"></p>
-    </div>
-
-    <div class="player" role="group" data-i18n-aria="fl.player">
-      <button class="iconbtn" id="prev" data-i18n-aria="fl.prev">&#9664;</button>
-      <button class="iconbtn play" id="play">&#9654;</button>
-      <button class="iconbtn" id="next" data-i18n-aria="fl.next">&#9654;&#9654;</button>
-      <div><div class="day" id="daylbl"></div><div class="daysub" id="daysub"></div></div>
-      <label class="sr" for="dayrange" data-i18n="fl.range"></label>
-      <input type="range" id="dayrange" min="1" max="10" value="1">
-    </div>
-
-    <div class="events" aria-live="polite"><ul id="events"></ul></div>
-
-    <div class="meters">
-      <div class="meter" id="m-disc"><div class="lbl"><span>Discovery</span><span data-i18n="fl.wip3"></span></div><div class="val"></div><div class="bar"><span></span></div></div>
-      <div class="meter" id="m-build"><div class="lbl"><span>Build</span><span data-i18n="fl.wip5"></span></div><div class="val"></div><div class="bar"><span></span></div></div>
-      <div class="meter" id="m-verify"><div class="lbl"><span data-i18n="fl.rpVerify"></span><span data-i18n="fl.limit13"></span></div><div class="val"></div><div class="bar"><span></span></div></div>
-    </div>
-
-    <div class="legend" id="legend"></div>
-    <div class="backlog" id="backlog"></div>
-    <div class="board" id="board"></div>
-
-  </div>
-</section>
-
 <section id="diskussion" class="dark dots on-dark">
   <div class="wrap">
     <div class="sec-head">
@@ -140,15 +107,8 @@
 <footer>
   <div class="wrap">
     <span data-i18n="ft.left"></span>
-    <span data-i18n="ft.right"></span>
   </div>
 </footer>
-
-<div class="scrim" id="scrim"></div>
-<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dr-title" aria-hidden="true">
-  <header><button class="close" id="dr-close">&#10005;</button><div id="dr-head"></div></header>
-  <div class="body" id="dr-body"></div>
-</aside>
 
 <script src="lang/de.js"></script>
 <script src="lang/en.js"></script>

@@ -10,7 +10,6 @@ window.AGILE_I18N.de = {
     "nav.aria": "Hauptnavigation",
     "nav.principles": "Was sich ändert",
     "nav.cycle": "Zyklus",
-    "nav.flow": "Beispiel-Sprint",
     "nav.discuss": "Diskussion",
     "nav.lang": "Sprache wählen",
 
@@ -19,7 +18,6 @@ window.AGILE_I18N.de = {
     "hero.lead": "Wie agil bleibt Agile wirklich, wenn Menschen und KI zusammen bauen und sich Bottlenecks verschieben?",
     "hero.thesis": "<b>These:</b> Ein Durchlauf ist ein Wasserfall. Viele schnelle Durchläufe, die voneinander lernen, sind agil.",
     "hero.cta2": "Mitdiskutieren",
-    "hero.cta1": "Beispiel-Sprint ansehen",
 
     "pr.title": "Die agilen Werte brauchen ein neues Fundament",
     "pr.lead": "Die KI baut schnell, aber sie fragt nicht nach. Was sie wissen muss, müsst ihr vorher klären und aufschreiben.",
@@ -47,58 +45,6 @@ window.AGILE_I18N.de = {
     "cy.pillNone": "keine Punkte",
     "cy.pillRP": "Review Points",
 
-    "fl.title": "Belegbox, Sprint 14",
-    "fl.lead": "<b>Belegbox</b> ist eine erfundene App für Steuerbelege. Produktziel: Am Jahresende fehlt kein Beleg. Drück auf Play oder öffne ein Ticket.",
-    "fl.budget": "Appetite {s}",
-    "fl.player": "Sprint abspielen",
-    "fl.prev": "Vorheriger Tag",
-    "fl.next": "Nächster Tag",
-    "fl.play": "Sprint abspielen",
-    "fl.pause": "Pause",
-    "fl.range": "Sprint-Tag",
-    "fl.day": "Tag",
-    "fl.wip3": "WIP-Limit 3",
-    "fl.wip5": "WIP-Limit 5",
-    "fl.rpVerify": "Review Points in Verify",
-    "fl.limit13": "Limit 13",
-    "fl.legend": "Ticketart:",
-    "fl.backlog": "Noch im Backlog:",
-    "fl.backlogEmpty": "Backlog: alle Sprint-Tickets gezogen",
-    "fl.team": "Team",
-    "fl.noEvent": "Kein besonderes Ereignis.",
-    "fl.hereDays": "Tag {n} hier",
-    "fl.open": "öffnen",
-    "fl.noPoints": "keine Punkte",
-    "fl.evals": "Evals",
-
-    "col.discovery": ["Discovery", "Lohnt sich das? WIP 3", "Appetite S / M / L"],
-    "col.build": ["Build", "nur mit Testkriterien, WIP 5", "keine Punkte"],
-    "col.verify": ["Verify", "inkl. Experimente, max. 13 Punkte", "Review Points"],
-    "col.learn": ["Learn", "Was haben wir gelernt?", "Entscheidung"],
-
-
-    "dr.close": "Schließen",
-    "dr.onDay": "Tag {d}:",
-    "dr.backlog": "Backlog",
-    "dr.budget": "{n} Review Points",
-    "dr.ki": "KI-Feature mit Evals",
-    "dr.wette": "Annahme",
-    "dr.outcome": "Woran wir es messen",
-    "dr.nz": "Gehört nicht dazu",
-    "dr.dop": "Testkriterien",
-    "dr.notShaped": "Keine. Die Idee wurde verworfen, bevor etwas gebaut wurde.",
-    "dr.evals": "Evals",
-    "dr.set": "Testset",
-    "dr.krit": "Kriterium",
-    "dr.schwelle": "Schwelle",
-    "dr.slices": "Teilschritte",
-    "dr.proof": "Nachweis:",
-    "dr.history": "Verlauf",
-    "dr.decision": "Entscheidung",
-    "dr.learning": "Learning:",
-    "dr.pending": "Steht noch aus. Spiel den Sprint weiter ab.",
-    "dr.nextSprint": "Läuft in den nächsten Sprint.",
-
     "q2.text": "Sind Sprints noch hilfreich, wenn Software in wenigen Stunden entwickelt und ausgeliefert werden kann?",
     "q2.by": '<b>Roman Pichler</b>, „Is Scrum Still Relevant for Product Managers?“, Dezember 2026 (eigene Übersetzung). <a href="https://www.romanpichler.com/blog/">Zu seinem Blog</a>',
 
@@ -112,8 +58,7 @@ window.AGILE_I18N.de = {
     "di.hypoOnNote": "Die Leiste erscheint rechts am Bildschirmrand. Text markieren und „Annotate“ wählen.",
     "di.setup": "Die Kommentare sind bald freigeschaltet. Überlegt euch bis dahin schon mal eure Antwort auf die Frage oben.",
 
-    "ft.left": "Agile Next Generation · offener Entwurf, Stand Dezember 2026",
-    "ft.right": "Belegbox und alle Tickets sind erfunden."
+    "ft.left": "Agile Next Generation · offener Entwurf, Stand Dezember 2026"
   },
 
   principles: [
@@ -161,156 +106,12 @@ window.AGILE_I18N.de = {
       ask: "Was wissen wir jetzt, das wir vor zwei Wochen nicht wussten?" }
   },
 
-  types: {
-    produkt: "Produkt",
-    experiment: "Experiment",
-    harness: "Technik und Wartung",
-    bugfix: "Bugfix"
-  },
-  stages: { discovery: "Discovery", build: "Build", verify: "Verify", learn: "Learn" },
-  decisions: { behalten: "Behalten", nachschaerfen: "Nachbessern", verwerfen: "Verwerfen" },
-  checkTypes: { sichtbar: "Sichtbar", verhalten: "Verhalten", unsichtbar: "Unsichtbar", verzoegert: "Verzögert" },
-
-  days: ["Mo, Woche 1", "Di, Woche 1", "Mi, Woche 1", "Do, Woche 1", "Fr, Woche 1",
-         "Mo, Woche 2", "Di, Woche 2", "Mi, Woche 2", "Do, Woche 2", "Fr, Woche 2"],
-
-  events: {
-    1: "Planning: 6 Tickets gezogen, Review Points geschätzt.",
-    7: "Daily: Verify liegt über dem Limit (17 von 13). Build zieht nichts Neues, zwei Devs reviewen mit.",
-    8: "Verify bleibt über dem Limit, weil BB-108 trotzdem gezogen wurde. Tickets warten länger auf Prüfung.",
-    10: "Review mit Support und Vertrieb, danach Retro. Neue Technik-Aufgabe: automatische Prüfsummen-Checks für Migrationen."
-  },
-
-  tickets: {
-    "BB-101": {
-      title: "Belegfoto statt Abtippen",
-      wette: "Wenn Nutzer:innen Belege fotografieren statt abtippen, erfassen sie mehr Belege pro Monat.",
-      outcome: "Erfasste Belege pro aktiver Person und Monat: von 6 auf 10",
-      nz: ["Keine automatische Kategorisierung (eigenes Ticket BB-103)", "Kein Mehrfach-Upload"],
-      dop: ["Given eingeloggt, When ich ein Foto aufnehme, Then steht der Beleg in unter 3 Sekunden in der Liste",
-            "Given ein unscharfes Foto, When ich es speichere, Then bekomme ich einen Hinweis zum Wiederholen",
-            "Fotos werden nur in der EU gespeichert und nach Löschung binnen 24 Stunden entfernt"],
-      slices: [["Aufnahme und Liste", "Screenshot-Tests auf 3 Geräten"], ["Unschärfe-Hinweis", "E2E-Test mit 20 Testfotos"],
-               ["Speicherort und Löschung", "Storage-Log, Review durch Datenschutz"], ["Tracking beleg_erfasst", "Synthetischer Tracking-Test"]],
-      notes: ["6 Interviews: Belege landen im Schuhkarton und werden einmal im Jahr abgetippt.",
-              "Testkriterien stehen, 8 Review Points geschätzt.",
-              "Agent baut Kamera-Flow und Liste. Tech entscheidet sich für die native Kamera-API.",
-              "Teilschritte 1 und 2 grün. Datenschutz-Review für Teilschritt 3 angefragt.",
-              "Datenschutz gibt frei, synthetischer Tracking-Test grün.",
-              "Ergebnis: Pilotgruppe erfasst 9,4 statt 6 Belege pro Monat."],
-      learning: "Das Foto senkt die Hürde deutlich. Ziel 10 knapp verfehlt, eine Erinnerung könnte den Rest bringen."
-    },
-    "BB-102": {
-      title: "A/B: Kamera vs. Datei-Upload",
-      wette: "Ein direkter Kamera-Button erhöht die Abschlussrate gegenüber dem Datei-Upload.",
-      outcome: "Abschlussrate im Upload-Flow. Guardrails: Abbruchrate, Support-Tickets",
-      nz: ["Kein Redesign der Belegliste"],
-      dop: ["50/50-Split, Laufzeit 7 Tage, mindestens 800 Sessions je Variante", "Entscheidungsregel: Kamera gewinnt ab +5 Prozentpunkten"],
-      slices: [["Split und Varianten", "E2E-Test beider Varianten"], ["Tracking upload_gestartet / upload_fertig", "Synthetischer Tracking-Test, Release-Check nach 24 h"],
-               ["Ergebnis", "Gehört in Learn, nicht in Verify"]],
-      notes: ["Hypothese, Hauptmetrik, Guardrails und Laufzeit festgelegt.",
-              "Agent baut beide Varianten hinter einem Feature Flag.",
-              "Test läuft. Tracking synthetisch geprüft, Release-Check nach 24 Stunden ok.",
-              "Kamera +11 Prozentpunkte Abschlussrate, Guardrails stabil."],
-      learning: "Die Kamera wird Standard, der Datei-Upload bleibt als Option."
-    },
-    "BB-103": {
-      title: "Belege automatisch kategorisieren",
-      wette: "Wenn Belege automatisch einer Steuerkategorie zugeordnet werden, sparen Nutzer:innen Zeit bei der Steuererklärung.",
-      outcome: "Anteil der Belege ohne manuelle Korrektur",
-      nz: ["Keine Steuerberatung, nur Zuordnung", "Keine Belege aus E-Mail-Postfächern"],
-      dop: ["Die Kategorie lässt sich mit einem Tipp korrigieren", "Unsichere Zuordnungen werden als Vorschlag markiert"],
-      evals: { set: "200 echte, anonymisierte Belege aus 12 Kategorien", krit: "Kategorie stimmt mit dem Label einer Steuerberaterin überein",
-               schwelle: "mindestens 90 % korrekt, unter 2 % gefährliche Fehlzuordnungen" },
-      slices: [["Korrektur-UI", "Screenshot-Test"], ["Eval-Lauf", "Eval-Report mit Konfusionsmatrix"],
-               ["Datenfluss zum Modell", "Review: keine personenbezogenen Daten im Prompt"]],
-      notes: ["Interviews mit Steuerberatung: 12 Kategorien decken 95 % der Belege ab.",
-              "Testset mit 200 Belegen vorbereitet, Schwelle 90 %.",
-              "Agent baut die Kategorisierung mit Modell-Aufruf und Korrektur-UI.",
-              "Eval-Lauf: 84 %. Unter der Schwelle.",
-              "Zurück in Build: Prompt mit Beispielen und Markierung für unsichere Fälle.",
-              "Eval-Lauf: 92 %, 1,5 % gefährliche Fehler. Datenfluss-Review ok.",
-              "Unsichere Fälle (8 %) bleiben als Vorschlag sichtbar."],
-      learning: "Die Markierung unsicherer Fälle war wichtiger als die letzte Prozentstelle Genauigkeit."
-    },
-    "BB-104": {
-      title: "Synthetische Tracking-Tests",
-      wette: "Wenn Tracking-Events automatisch gegen den Tracking-Plan getestet werden, sinken die Review Points für Tracking von 3 auf 1.",
-      outcome: "Review Points pro Teilschritt mit Tracking",
-      nz: ["Keine Prüfung der Dashboards"],
-      dop: ["Jeder Trigger im Tracking-Plan hat einen E2E-Test", "Der Test schlägt fehl bei fehlender Property oder falschem Typ"],
-      slices: [["Testabdeckung", "Report: 24 von 24 Events abgedeckt"]],
-      notes: ["Auslöser aus der letzten Retro: Tracking-Reviews dauerten im Schnitt 2 Tage. Agent erzeugt Tests aus dem Tracking-Plan.",
-              "Tech-Review der Testsuite.",
-              "Läuft ab jetzt in jeder Pipeline."],
-      learning: "Tracking braucht nur noch 1 Review Point. Davon profitiert BB-109 schon in diesem Sprint."
-    },
-    "BB-105": {
-      title: "Upload bricht bei großen PDFs ab",
-      wette: "Fehler: PDFs über 5 MB brechen den Upload ab. 14 Support-Fälle in einer Woche.",
-      outcome: "Keine Abbrüche bei PDFs bis 20 MB",
-      nz: ["Keine Komprimierung"],
-      dop: ["PDF bis 20 MB lädt vollständig", "Regressionstest ist ergänzt"],
-      slices: [["Regressionstest", "Test mit drei PDF-Größen"]],
-      notes: ["Agent findet das Größenlimit im Upload-Service.", "Regressionstest grün.", "Erledigt und ausgeliefert."],
-      learning: "Upload-Limits gehören künftig in die Vorgaben jedes Tickets."
-    },
-    "BB-106": {
-      title: "Push-Erinnerung am Monatsende",
-      wette: "Eine Push-Erinnerung am Monatsende erhöht die Zahl erfasster Belege.",
-      outcome: "Erfasste Belege in der letzten Monatswoche. Guardrail: Abmelderate von Pushes",
-      nz: ["Keine E-Mail-Erinnerung"],
-      dop: ["50/50-Split, Laufzeit 7 Tage", "Entscheidungsregel: +10 % Belege bei stabiler Abmelderate"],
-      slices: [["Push-Versand", "E2E-Test mit Testgeräten"], ["Ergebnis", "Gehört in Learn"]],
-      notes: ["Testkriterien standen schon. Agent baut den Push hinter einem Feature Flag.",
-              "Test läuft.",
-              "Kein Unterschied bei erfassten Belegen, Abmelderate +0,8 %."],
-      learning: "Erinnerungen ohne konkreten Anlass werden ignoriert."
-    },
-    "BB-107": {
-      title: "Export an die Steuerberatung",
-      wette: "Ein direkter Export an die Steuerberatung spart Nutzer:innen einen Arbeitsschritt.",
-      outcome: "Anteil der Nutzer:innen, die exportieren",
-      nz: [], dop: [], slices: [],
-      notes: ["Start mit Appetite M (3 Tage).",
-              "8 Interviews: 7 von 8 nutzen bereits das Portal ihrer Steuerberatung.",
-              "Appetite aufgebraucht, Annahme widerlegt. Verworfen, bevor gebaut wurde."],
-      learning: "Der Engpass ist nicht der Export, sondern das Sammeln der Belege."
-    },
-    "BB-108": {
-      title: "Speicher in EU-Region migrieren",
-      wette: "Alle Belegfotos liegen in einer EU-Region, damit die Datenschutzzusage aus BB-101 hält.",
-      outcome: "100 % der Bestandsdaten in der EU-Region",
-      nz: ["Keine Änderung am Datenmodell"],
-      dop: ["Alle Bestandsdaten migriert, Prüfsummen stimmen", "Kein Ausfall über 5 Minuten"],
-      slices: [["Datenintegrität", "Prüfsummen-Report"], ["Ausfallzeit", "Monitoring während der Migration"]],
-      notes: ["Agent erstellt Migrationsskript und Rollback-Plan.",
-              "Probelauf auf Staging, der Prüfsummen-Report wird geprüft.",
-              "Produktivmigration am Wochenende. Das Review läuft in den nächsten Sprint."],
-      learning: ""
-    },
-    "BB-109": {
-      title: "Onboarding in drei Schritten",
-      wette: "Ein kürzeres Onboarding senkt die Abbrüche vor dem ersten Beleg.",
-      outcome: "Abschlussrate Onboarding: von 58 % auf über 70 %",
-      nz: ["Keine neue Registrierung"],
-      dop: ["Onboarding hat maximal 3 Schritte", "Event onboarding_fertig feuert in allen Varianten"],
-      slices: [["Flow", "Screenshot-Tests"], ["Tracking onboarding_fertig", "Synthetischer Tracking-Test, dank BB-104 nur 1 Punkt"]],
-      notes: ["Session-Aufzeichnungen: 40 % brechen in Schritt 4 von 6 ab.",
-              "Onboarding auf 3 Schritte gekürzt, Testkriterium: Abschlussrate über 70 %.",
-              "Agent baut das gekürzte Onboarding.",
-              "Review gestartet."],
-      learning: ""
-    }
-  },
-
   topics: {
     allgemein: ["Allgemein", "Wie lange ergibt klassisches Agile noch Sinn, wenn Agenten mitbauen?"],
     p1: ["Wenige klare Prozesse", "Wie verhindert ihr, dass ihr mit KI aneinander vorbeibaut?"],
     p2: ["Lebende Dokumentation", "Wer prüft bei euch, was Agenten in die Dokumentation schreiben?"],
     p3: ["Discovery mit Appetite", "Wie entscheidet ihr, wie viel euch eine Idee wert ist?"],
     p4: ["Den eigenen Spielraum kennen", "Welche Veränderung habt ihr zuletzt bewusst ignoriert?"],
-    zyklus: ["Der Zyklus", "Gebaut wird laufend. Braucht ihr den Sprint noch als gemeinsamen Takt?"],
-    flow: ["Der Beispiel-Sprint", "Was würde in eurem Team anders laufen?"]
+    zyklus: ["Der Zyklus", "Gebaut wird laufend. Braucht ihr den Sprint noch als gemeinsamen Takt?"]
   }
 };

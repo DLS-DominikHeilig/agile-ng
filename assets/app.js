@@ -13,41 +13,9 @@ const GISCUS = {
 
 /* ===== Sprachunabhängige Daten ===== */
 const LANGS = Object.keys(window.AGILE_I18N);
-const TYPE_COLORS = { produkt: "var(--blue)", experiment: "var(--tq)", harness: "var(--n300)", bugfix: "var(--red)" };
 const PRINCIPLE_IDS = ["p1", "p2", "p3", "p4"];
-const TOPIC_IDS = ["allgemein", "p1", "p2", "p3", "p4", "zyklus", "flow"];
+const TOPIC_IDS = ["allgemein", "p1", "p2", "p3", "p4", "zyklus"];
 
-/* steps: [Tag, Spalte]; die Notiz zu jedem Schritt steht im Sprachpaket (tickets[id].notes, gleiche Reihenfolge).
-   slices: Prüfart je Prüfscheibe; Name und Nachweis stehen im Sprachpaket. */
-const TICKETS = [
-  { id: "BB-101", type: "produkt", appetite: "M", rp: 8, decision: "behalten",
-    slices: ["sichtbar", "verhalten", "unsichtbar", "unsichtbar"],
-    steps: [[1, "discovery"], [3, "discovery"], [4, "build"], [6, "verify"], [8, "verify"], [9, "learn"]] },
-  { id: "BB-102", type: "experiment", appetite: "S", rp: 2, decision: "behalten",
-    slices: ["verhalten", "unsichtbar", "verzoegert"],
-    steps: [[1, "discovery"], [2, "build"], [3, "verify"], [10, "learn"]] },
-  { id: "BB-103", type: "produkt", appetite: "M", rp: 5, ki: true, decision: "behalten",
-    slices: ["sichtbar", "verhalten", "unsichtbar"],
-    steps: [[1, "discovery"], [2, "discovery"], [3, "build"], [4, "verify"], [6, "build"], [7, "verify"], [9, "learn"]] },
-  { id: "BB-104", type: "harness", rp: 2, decision: "behalten",
-    slices: ["verhalten"],
-    steps: [[2, "build"], [4, "verify"], [5, "learn"]] },
-  { id: "BB-105", type: "bugfix", rp: 1, decision: "behalten",
-    slices: ["verhalten"],
-    steps: [[4, "build"], [5, "verify"], [6, "learn"]] },
-  { id: "BB-106", type: "experiment", appetite: "S", rp: 2, decision: "verwerfen",
-    slices: ["verhalten", "verzoegert"],
-    steps: [[1, "build"], [3, "verify"], [9, "learn"]] },
-  { id: "BB-107", type: "produkt", appetite: "M", decision: "verwerfen",
-    slices: [],
-    steps: [[5, "discovery"], [6, "discovery"], [7, "learn"]] },
-  { id: "BB-108", type: "harness", rp: 5,
-    slices: ["unsichtbar", "unsichtbar"],
-    steps: [[6, "build"], [8, "verify"], [10, "verify"]] },
-  { id: "BB-109", type: "produkt", appetite: "S", rp: 3,
-    slices: ["sichtbar", "unsichtbar"],
-    steps: [[6, "discovery"], [8, "discovery"], [9, "build"], [10, "verify"]] }
-];
 const FLOW_NODES = [
   ["backlog", 30, 150, 150, 84], ["planning", 240, 150, 150, 84], ["build", 430, 150, 150, 84],
   ["verify", 620, 150, 150, 84], ["review", 810, 150, 150, 84], ["retro", 1000, 150, 150, 84],
@@ -56,7 +24,7 @@ const FLOW_NODES = [
 
 /* ===== Zustand ===== */
 let lang = detectLang();
-let day = 1, timer = null, openId = null, lastFocus = null, flowKey = "planning", topic = "allgemein", hypoOn = false;
+let flowKey = "planning", topic = "allgemein", hypoOn = false;
 
 /* ===== Hilfen ===== */
 const $ = s => document.querySelector(s);
@@ -64,8 +32,6 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;",
 const L = () => window.AGILE_I18N[lang];
 const u = (key, vars) => { let s = L().ui[key]; if (s == null) s = window.AGILE_I18N.de.ui[key] ?? key;
   if (vars && typeof s === "string") for (const k in vars) s = s.split("{" + k + "}").join(vars[k]); return s; };
-const tx = id => L().tickets[id];
-const typeDot = t => `<span class="dot" style="background:${TYPE_COLORS[t]}"></span>`;
 
 function detectLang() {
   const p = new URLSearchParams(location.search).get("lang");
@@ -89,11 +55,9 @@ function applyStatic() {
   document.querySelectorAll("[data-i18n]").forEach(el => { el.innerHTML = u(el.dataset.i18n); });
   document.querySelectorAll("[data-i18n-aria]").forEach(el => el.setAttribute("aria-label", u(el.dataset.i18nAria)));
   $("#langswitch").innerHTML = LANGS.map(l => `<button data-lang="${l}" lang="${l}" aria-pressed="${l === lang}">${esc(window.AGILE_I18N[l].label)}</button>`).join("");
-  $("#dr-close").setAttribute("aria-label", u("dr.close"));
   $("#flowsvg").setAttribute("aria-label", u("cy.aria"));
   $("#hypo").textContent = hypoOn ? u("di.hypoOn") : u("di.hypo");
   $("#hypo-note").textContent = hypoOn ? u("di.hypoOnNote") : u("di.hypoNote");
-  setPlayLabel();
 }
 
 /* ===== Wasserfall im Einstieg ===== */
@@ -170,126 +134,6 @@ $("#flowsvg").addEventListener("click", e => { const n = e.target.closest(".node
 $("#flowsvg").addEventListener("keydown", e => { const n = e.target.closest(".node");
   if (n && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); showFlow(n.dataset.k); } });
 
-/* ===== Kanban ===== */
-function stageAt(t, d) { let s = null; t.steps.forEach((st, i) => { if (st[0] <= d) s = [st[0], st[1], i]; }); return s; }
-function enteredAt(t, d) {
-  const cur = stageAt(t, d); if (!cur) return null; let e = cur[0];
-  for (let i = t.steps.length - 1; i >= 0; i--) { const s = t.steps[i]; if (s[0] > d) continue; if (s[1] === cur[1]) e = s[0]; else break; }
-  return e;
-}
-function renderLegend() {
-  const types = L().types;
-  $("#legend").innerHTML = `<b style="color:#222">${esc(u("fl.legend"))}</b>` +
-    Object.keys(types).map(k => `<span>${typeDot(k)}${esc(types[k])}</span>`).join("");
-}
-function chipsFor(t, stage) {
-  const c = [];
-  if ((stage === "discovery" || t.type === "experiment") && t.appetite && stage !== "learn") c.push(`<span class="tag tag-yellow">${esc(u("fl.budget", { s: t.appetite }))}</span>`);
-  if (stage === "verify" && t.rp) c.push(`<span class="tag tag-dark">${t.rp} RP</span>`);
-  if (stage === "build") c.push(`<span class="tag tag-line">${esc(u("fl.noPoints"))}</span>`);
-  if (stage === "learn" && t.decision) c.push(`<span class="tag ${t.decision === "verwerfen" ? "tag-red" : "tag-tq"}">${esc(L().decisions[t.decision])}</span>`);
-  if (t.ki && stage !== "learn") c.push(`<span class="tag tag-blue">${esc(u("fl.evals"))}</span>`);
-  return c.join("");
-}
-function cardHTML(t, d) {
-  const st = stageAt(t, d), e = enteredAt(t, d), fresh = e === d, title = tx(t.id).title;
-  const right = st[1] === "learn" ? `${u("fl.day")} ${e}` : u("fl.hereDays", { n: d - e + 1 });
-  return `<button class="card${fresh ? " fresh" : ""}" data-id="${t.id}" aria-label="${esc(t.id + " " + title + ", " + u("fl.open"))}">
-    <div class="meta">${typeDot(t.type)}${t.id}<span style="margin-left:auto">${esc(right)}</span></div>
-    <div class="title">${esc(title)}</div><div class="chips">${chipsFor(t, st[1])}</div></button>`;
-}
-function renderBoard(animate) {
-  const d = day;
-  const before = {}; document.querySelectorAll("#board .card").forEach(c => before[c.dataset.id] = c.getBoundingClientRect());
-  const by = { discovery: [], build: [], verify: [], behalten: [], nachschaerfen: [], verwerfen: [] }, back = [];
-  TICKETS.forEach(t => { const s = stageAt(t, d); if (!s) { back.push(t); return; } if (s[1] === "learn") by[t.decision].push(t); else by[s[1]].push(t); });
-  const head = (key, count) => { const [t, sub, chip] = u("col." + key);
-    const cls = { discovery: "tag-yellow", build: "tag-line", verify: "tag-dark", learn: "tag-tq" }[key];
-    return `<div class="col-head"><div class="t">${esc(t)}<span class="small muted">${count}</span></div><div class="s">${esc(sub)}</div><span class="tag ${cls}">${esc(chip)}</span></div>`; };
-  const col = (key, arr) => `<div class="col">${head(key, arr.length)}<div class="col-body">${arr.map(t => cardHTML(t, d)).join("")}</div></div>`;
-  const learnCount = by.behalten.length + by.nachschaerfen.length + by.verwerfen.length;
-  const learn = `<div class="col">${head("learn", learnCount)}<div class="col-body">${["behalten", "nachschaerfen", "verwerfen"].map(z =>
-    `<div class="zone"><div class="zl">${esc(L().decisions[z])}</div>${by[z].map(t => cardHTML(t, d)).join("")}</div>`).join("")}</div></div>`;
-  $("#board").innerHTML = col("discovery", by.discovery) + col("build", by.build) + col("verify", by.verify) + learn;
-  $("#backlog").innerHTML = back.length
-    ? `<span class="lbl">${esc(u("fl.backlog"))}</span>` + back.map(t => `<button class="mini" data-id="${t.id}">${typeDot(t.type)}${t.id} ${esc(tx(t.id).title)}</button>`).join("")
-    : `<span class="lbl">${esc(u("fl.backlogEmpty"))}</span>`;
-  if (animate && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    document.querySelectorAll("#board .card").forEach(c => {
-      const b = before[c.dataset.id]; if (!b) return; const a = c.getBoundingClientRect();
-      const dx = b.left - a.left, dy = b.top - a.top; if (!dx && !dy) return;
-      c.animate([{ transform: `translate(${dx}px,${dy}px)` }, { transform: "none" }], { duration: 450, easing: "cubic-bezier(.2,.7,.2,1)" });
-    });
-  }
-  $("#daylbl").textContent = `${u("fl.day")} ${d}`; $("#daysub").textContent = L().days[d - 1]; $("#dayrange").value = d;
-
-  const ev = []; if (L().events[d]) ev.push(`<li><b>${esc(u("fl.team"))}</b><span>${esc(L().events[d])}</span></li>`);
-  TICKETS.forEach(t => t.steps.forEach((s, i) => { if (s[0] === d) ev.push(`<li><b>${typeDot(t.type)} ${t.id}</b><span>${esc(tx(t.id).notes[i])}</span></li>`); }));
-  $("#events").innerHTML = ev.join("") || `<li class="muted">${esc(u("fl.noEvent"))}</li>`;
-
-  const rp = by.verify.reduce((a, t) => a + (t.rp || 0), 0);
-  setMeter("#m-disc", by.discovery.length, 3); setMeter("#m-build", by.build.length, 5); setMeter("#m-verify", rp, 13);
-
-}
-function setMeter(sel, v, max) {
-  const m = $(sel); m.querySelector(".val").textContent = `${v} / ${max}`;
-  m.querySelector(".bar span").style.width = Math.min(100, v / max * 100) + "%"; m.classList.toggle("over", v > max);
-}
-function go(d) { day = Math.max(1, Math.min(10, d)); renderBoard(true); if (openId) openTicket(openId, true); }
-function setPlayLabel() { $("#play").setAttribute("aria-label", timer ? u("fl.pause") : u("fl.play")); $("#play").innerHTML = timer ? "&#10074;&#10074;" : "&#9654;"; }
-function stop() { if (timer) { clearInterval(timer); timer = null; setPlayLabel(); } }
-$("#prev").onclick = () => { stop(); go(day - 1); };
-$("#next").onclick = () => { stop(); go(day + 1); };
-$("#dayrange").oninput = e => { stop(); go(+e.target.value); };
-$("#play").onclick = () => {
-  if (timer) { stop(); return; }
-  if (day >= 10) go(1);
-  timer = setInterval(() => { if (day >= 10) { stop(); return; } go(day + 1); }, 1800); setPlayLabel();
-};
-
-/* ===== Ticket-Detail ===== */
-function openTicket(id, refresh) {
-  const t = TICKETS.find(x => x.id === id), x = tx(id), st = stageAt(t, day);
-  if (!refresh) lastFocus = document.activeElement;
-  openId = id;
-  const stageName = st ? L().stages[st[1]] : u("dr.backlog");
-  $("#dr-head").innerHTML = `<div class="small" style="display:flex;gap:8px;align-items:center;color:var(--text2);font-weight:600">${typeDot(t.type)}${esc(L().types[t.type])} · ${t.id}</div>
-    <h3 class="h2" id="dr-title" style="margin:6px 48px 12px 0">${esc(x.title)}</h3>
-    <div style="display:flex;gap:8px;flex-wrap:wrap">
-      <span class="tag tag-line">${esc(u("dr.onDay", { d: day }))} ${esc(stageName)}</span>
-      ${t.appetite ? `<span class="tag tag-yellow">${esc(u("fl.budget", { s: t.appetite }))}</span>` : ""}
-      ${t.rp ? `<span class="tag tag-dark">${esc(u("dr.budget", { n: t.rp }))}</span>` : ""}
-      ${t.ki ? `<span class="tag tag-blue">${esc(u("dr.ki"))}</span>` : ""}</div>`;
-  const h = k => `<h4>${esc(u(k))}</h4>`;
-  const ul = a => `<ul>${a.map(v => `<li>${esc(v)}</li>`).join("")}</ul>`;
-  let b = `<div>${h("dr.wette")}<p style="margin:0">${esc(x.wette)}</p></div><div>${h("dr.outcome")}<p style="margin:0">${esc(x.outcome)}</p></div>`;
-  if (x.nz.length) b += `<div>${h("dr.nz")}${ul(x.nz)}</div>`;
-  b += x.dop.length ? `<div>${h("dr.dop")}${ul(x.dop)}</div>` : `<div>${h("dr.dop")}<p class="muted" style="margin:0">${esc(u("dr.notShaped"))}</p></div>`;
-  if (x.evals) b += `<div>${h("dr.evals")}<div class="evals"><dl class="kv"><dt>${esc(u("dr.set"))}</dt><dd>${esc(x.evals.set)}</dd><dt>${esc(u("dr.krit"))}</dt><dd>${esc(x.evals.krit)}</dd><dt>${esc(u("dr.schwelle"))}</dt><dd>${esc(x.evals.schwelle)}</dd></dl></div></div>`;
-  if (t.slices.length) b += `<div>${h("dr.slices")}<div class="slices">${t.slices.map((art, i) => {
-    const cls = art === "unsichtbar" ? "tag-dark" : art === "verzoegert" ? "tag-yellow" : "tag-line";
-    return `<div class="slice"><span class="n">${esc(x.slices[i][0])}</span><span class="tag ${cls}">${esc(L().checkTypes[art])}</span><span class="p">${esc(u("dr.proof"))} ${esc(x.slices[i][1])}</span></div>`; }).join("")}</div></div>`;
-  b += `<div>${h("dr.history")}<ul class="timeline">${t.steps.map((s, i) => {
-    const cls = s[0] < day ? "done" : s[0] === day ? "now" : "future";
-    return `<li class="${cls}"><div class="d">${esc(u("fl.day"))} ${s[0]} · ${esc(L().stages[s[1]])}</div>${esc(x.notes[i])}</li>`; }).join("")}</ul></div>`;
-  if (t.decision) {
-    b += st && st[1] === "learn"
-      ? `<div class="decision ${t.decision}"><h4>${esc(u("dr.decision"))}: ${esc(L().decisions[t.decision])}</h4><p style="margin:0"><b>${esc(u("dr.learning"))}</b> ${esc(x.learning)}</p></div>`
-      : `<div class="decision"><h4>${esc(u("dr.decision"))}</h4><p class="muted" style="margin:0">${esc(u("dr.pending"))}</p></div>`;
-  } else b += `<div class="decision"><h4>${esc(u("dr.decision"))}</h4><p class="muted" style="margin:0">${esc(u("dr.nextSprint"))}</p></div>`;
-  $("#dr-body").innerHTML = b;
-  if (!refresh) {
-    $("#drawer").classList.add("open"); $("#drawer").setAttribute("aria-hidden", "false"); $("#scrim").classList.add("open");
-    $("#dr-close").focus();
-  }
-}
-function closeTicket() {
-  openId = null; $("#drawer").classList.remove("open"); $("#drawer").setAttribute("aria-hidden", "true"); $("#scrim").classList.remove("open");
-  if (lastFocus) lastFocus.focus();
-}
-$("#dr-close").onclick = closeTicket; $("#scrim").onclick = closeTicket;
-document.addEventListener("keydown", e => { if (e.key === "Escape" && openId) closeTicket(); });
-
 /* ===== Diskussion ===== */
 function renderTopics() {
   $("#topics").innerHTML = TOPIC_IDS.map(id => `<button class="topic" data-t="${id}" aria-pressed="${id === topic}">${esc(L().topics[id][0])}</button>`).join("");
@@ -314,7 +158,6 @@ function setTopic(id) {
 }
 $("#topics").addEventListener("click", e => { const b = e.target.closest(".topic"); if (b) setTopic(b.dataset.t); });
 document.addEventListener("click", e => {
-  const c = e.target.closest(".card,.mini"); if (c) { openTicket(c.dataset.id); return; }
   const d = e.target.closest(".discuss-link"); if (d) { setTopic(d.dataset.topic); $("#diskussion").scrollIntoView(); return; }
   const l = e.target.closest(".lang button"); if (l) setLang(l.dataset.lang);
 });
@@ -326,7 +169,6 @@ $("#hypo").onclick = () => {
 
 /* ===== Start ===== */
 function renderAll() {
-  applyStatic(); renderWaterfall(); renderPrinciples(); renderAco(); renderFlow(); renderLegend(); renderBoard(false); renderTopics();
-  if (openId) openTicket(openId, true);
+  applyStatic(); renderWaterfall(); renderPrinciples(); renderAco(); renderFlow(); renderTopics();
 }
 renderAll();

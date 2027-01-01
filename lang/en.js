@@ -8,7 +8,6 @@ window.AGILE_I18N.en = {
     "nav.aria": "Main navigation",
     "nav.principles": "What changes",
     "nav.cycle": "Cycle",
-    "nav.flow": "Example sprint",
     "nav.discuss": "Discussion",
     "nav.lang": "Choose language",
 
@@ -17,7 +16,6 @@ window.AGILE_I18N.en = {
     "hero.lead": "How agile does agile really stay when people and AI build together and bottlenecks shift?",
     "hero.thesis": "<b>Thesis:</b> One pass is a waterfall. Many fast passes that learn from each other are agile.",
     "hero.cta2": "Join the discussion",
-    "hero.cta1": "See an example sprint",
 
     "pr.title": "The agile values need a new foundation",
     "pr.lead": "AI builds fast, but it does not ask questions. Whatever it needs to know, you have to settle and write down first.",
@@ -45,58 +43,6 @@ window.AGILE_I18N.en = {
     "cy.pillNone": "no points",
     "cy.pillRP": "Review Points",
 
-    "fl.title": "Receiptbox, Sprint 14",
-    "fl.lead": "<b>Receiptbox</b> is a made-up app for tax receipts. Product goal: no receipt is missing at the end of the year. Press play or open a ticket.",
-    "fl.budget": "Appetite {s}",
-    "fl.player": "Play the sprint",
-    "fl.prev": "Previous day",
-    "fl.next": "Next day",
-    "fl.play": "Play the sprint",
-    "fl.pause": "Pause",
-    "fl.range": "Sprint day",
-    "fl.day": "Day",
-    "fl.wip3": "WIP limit 3",
-    "fl.wip5": "WIP limit 5",
-    "fl.rpVerify": "Review Points in Verify",
-    "fl.limit13": "Limit 13",
-    "fl.legend": "Ticket type:",
-    "fl.backlog": "Still in backlog:",
-    "fl.backlogEmpty": "Backlog: all sprint tickets pulled",
-    "fl.team": "Team",
-    "fl.noEvent": "Nothing special today.",
-    "fl.hereDays": "day {n} here",
-    "fl.open": "open",
-    "fl.noPoints": "no points",
-    "fl.evals": "Evals",
-
-    "col.discovery": ["Discovery", "Is it worth it? WIP 3", "Appetite S / M / L"],
-    "col.build": ["Build", "only with test criteria, WIP 5", "no points"],
-    "col.verify": ["Verify", "incl. experiments, max. 13 points", "Review Points"],
-    "col.learn": ["Learn", "What did we learn?", "Decision"],
-
-
-    "dr.close": "Close",
-    "dr.onDay": "Day {d}:",
-    "dr.backlog": "Backlog",
-    "dr.budget": "{n} Review Points",
-    "dr.ki": "AI feature with evals",
-    "dr.wette": "Assumption",
-    "dr.outcome": "How we measure it",
-    "dr.nz": "Not included",
-    "dr.dop": "Test criteria",
-    "dr.notShaped": "None. The idea was discarded before anything was built.",
-    "dr.evals": "Evals",
-    "dr.set": "Test set",
-    "dr.krit": "Criterion",
-    "dr.schwelle": "Threshold",
-    "dr.slices": "Steps",
-    "dr.proof": "Evidence:",
-    "dr.history": "History",
-    "dr.decision": "Decision",
-    "dr.learning": "Learning:",
-    "dr.pending": "Still open. Keep playing the sprint.",
-    "dr.nextSprint": "Carries over into the next sprint.",
-
     "q2.text": "Are sprints still helpful when software can be developed and deployed in a few hours?",
     "q2.by": '<b>Roman Pichler</b>, “Is Scrum Still Relevant for Product Managers?”, December 2026. <a href="https://www.romanpichler.com/blog/">Visit his blog</a>',
 
@@ -110,8 +56,7 @@ window.AGILE_I18N.en = {
     "di.hypoOnNote": "The sidebar appears on the right edge of the screen. Highlight text and choose “Annotate”.",
     "di.setup": "Comments will open soon. Until then, think about your answer to the question above.",
 
-    "ft.left": "Agile Next Generation · open draft, December 2026",
-    "ft.right": "Receiptbox and all tickets are made up."
+    "ft.left": "Agile Next Generation · open draft, December 2026"
   },
 
   principles: [
@@ -159,156 +104,12 @@ window.AGILE_I18N.en = {
       ask: "What do we know now that we did not know two weeks ago?" }
   },
 
-  types: {
-    produkt: "Product",
-    experiment: "Experiment",
-    harness: "Tech and maintenance",
-    bugfix: "Bug fix"
-  },
-  stages: { discovery: "Discovery", build: "Build", verify: "Verify", learn: "Learn" },
-  decisions: { behalten: "Keep", nachschaerfen: "Improve", verwerfen: "Discard" },
-  checkTypes: { sichtbar: "Visible", verhalten: "Behavior", unsichtbar: "Invisible", verzoegert: "Delayed" },
-
-  days: ["Mon, week 1", "Tue, week 1", "Wed, week 1", "Thu, week 1", "Fri, week 1",
-         "Mon, week 2", "Tue, week 2", "Wed, week 2", "Thu, week 2", "Fri, week 2"],
-
-  events: {
-    1: "Planning: 6 tickets pulled, Review Points estimated.",
-    7: "Daily: Verify is over the limit (17 of 13). Build pulls nothing new, two devs help with reviews.",
-    8: "Verify stays over the limit because BB-108 was pulled anyway. Tickets wait longer to be checked.",
-    10: "Review with support and sales, then retro. New tech task: automated checksum checks for migrations."
-  },
-
-  tickets: {
-    "BB-101": {
-      title: "Receipt photo instead of typing",
-      wette: "If people photograph receipts instead of typing them in, they capture more receipts per month.",
-      outcome: "Receipts captured per active person per month: from 6 to 10",
-      nz: ["No automatic categorization (separate ticket BB-103)", "No multi-upload"],
-      dop: ["Given I am logged in, When I take a photo, Then the receipt shows up in the list in under 3 seconds",
-            "Given a blurry photo, When I save it, Then I get a hint to retake it",
-            "Photos are stored in the EU only and removed within 24 hours after deletion"],
-      slices: [["Capture and list", "Screenshot tests on 3 devices"], ["Blur hint", "E2E test with 20 test photos"],
-               ["Storage location and deletion", "Storage log, review by data protection"], ["Tracking receipt_captured", "Synthetic tracking test"]],
-      notes: ["6 interviews: receipts end up in a shoebox and get typed in once a year.",
-              "Test criteria in place, 8 Review Points estimated.",
-              "Agent builds camera flow and list. Tech goes with the native camera API.",
-              "Steps 1 and 2 green. Data protection review requested for step 3.",
-              "Data protection signs off, synthetic tracking test green.",
-              "Result: pilot group captures 9.4 instead of 6 receipts per month."],
-      learning: "The photo lowers the barrier a lot. Target of 10 narrowly missed, a reminder might close the gap."
-    },
-    "BB-102": {
-      title: "A/B: camera vs. file upload",
-      wette: "A direct camera button raises the completion rate compared to file upload.",
-      outcome: "Completion rate in the upload flow. Guardrails: drop-off rate, support tickets",
-      nz: ["No redesign of the receipt list"],
-      dop: ["50/50 split, 7 days, at least 800 sessions per variant", "Decision rule: camera wins at +5 percentage points or more"],
-      slices: [["Split and variants", "E2E test of both variants"], ["Tracking upload_started / upload_done", "Synthetic tracking test, release check after 24 h"],
-               ["Result", "Belongs in Learn, not in Verify"]],
-      notes: ["Hypothesis, primary metric, guardrails and duration set.",
-              "Agent builds both variants behind a feature flag.",
-              "Test running. Tracking checked synthetically, release check after 24 hours ok.",
-              "Camera +11 percentage points completion rate, guardrails stable."],
-      learning: "Camera becomes the default, file upload stays as an option."
-    },
-    "BB-103": {
-      title: "Categorize receipts automatically",
-      wette: "If receipts are assigned to a tax category automatically, people save time on their tax return.",
-      outcome: "Share of receipts without manual correction",
-      nz: ["No tax advice, only categorization", "No receipts from email inboxes"],
-      dop: ["The category can be corrected with one tap", "Uncertain assignments are marked as a suggestion"],
-      evals: { set: "200 real, anonymized receipts across 12 categories", krit: "Category matches the label of a tax advisor",
-               schwelle: "at least 90 % correct, under 2 % harmful misassignments" },
-      slices: [["Correction UI", "Screenshot test"], ["Eval run", "Eval report with confusion matrix"],
-               ["Data flow to the model", "Review: no personal data in the prompt"]],
-      notes: ["Interviews with tax advisors: 12 categories cover 95 % of receipts.",
-              "Test set of 200 receipts prepared, threshold 90 %.",
-              "Agent builds categorization with a model call and correction UI.",
-              "Eval run: 84 %. Below threshold.",
-              "Back to Build: prompt with examples and a flag for uncertain cases.",
-              "Eval run: 92 %, 1.5 % harmful errors. Data flow review ok.",
-              "Uncertain cases (8 %) stay visible as suggestions."],
-      learning: "Flagging uncertain cases mattered more than the last percentage point of accuracy."
-    },
-    "BB-104": {
-      title: "Synthetic tracking tests",
-      wette: "If tracking events are tested automatically against the tracking plan, Review Points for tracking drop from 3 to 1.",
-      outcome: "Review Points per step with tracking",
-      nz: ["No checks of dashboards"],
-      dop: ["Every trigger in the tracking plan has an E2E test", "The test fails on a missing property or wrong type"],
-      slices: [["Test coverage", "Report: 24 of 24 events covered"]],
-      notes: ["Trigger from the last retro: tracking reviews took 2 days on average. Agent generates tests from the tracking plan.",
-              "Tech review of the test suite.",
-              "Now runs in every pipeline."],
-      learning: "Tracking now needs only 1 Review Point. BB-109 already benefits in this sprint."
-    },
-    "BB-105": {
-      title: "Upload fails for large PDFs",
-      wette: "Bug: PDFs over 5 MB break the upload. 14 support cases in one week.",
-      outcome: "No failures for PDFs up to 20 MB",
-      nz: ["No compression"],
-      dop: ["PDF up to 20 MB uploads completely", "Regression test added"],
-      slices: [["Regression test", "Test with three PDF sizes"]],
-      notes: ["Agent finds the size limit in the upload service.", "Regression test green.", "Done and shipped."],
-      learning: "Upload limits belong in the requirements of every ticket from now on."
-    },
-    "BB-106": {
-      title: "Push reminder at month end",
-      wette: "A push reminder at the end of the month increases the number of captured receipts.",
-      outcome: "Receipts captured in the last week of the month. Guardrail: push opt-out rate",
-      nz: ["No email reminder"],
-      dop: ["50/50 split, 7 days", "Decision rule: +10 % receipts with a stable opt-out rate"],
-      slices: [["Push delivery", "E2E test with test devices"], ["Result", "Belongs in Learn"]],
-      notes: ["Test criteria were already in place. Agent builds the push behind a feature flag.",
-              "Test running.",
-              "No difference in captured receipts, opt-out rate +0.8 %."],
-      learning: "Reminders without a concrete reason get ignored."
-    },
-    "BB-107": {
-      title: "Export to the tax advisor",
-      wette: "A direct export to the tax advisor saves people a step.",
-      outcome: "Share of people who export",
-      nz: [], dop: [], slices: [],
-      notes: ["Start with appetite M (3 days).",
-              "8 interviews: 7 of 8 already use their tax advisor's portal.",
-              "Appetite used up, assumption disproven. Discarded before anything was built."],
-      learning: "The bottleneck is not the export, it is collecting the receipts."
-    },
-    "BB-108": {
-      title: "Migrate storage to an EU region",
-      wette: "All receipt photos live in an EU region so the data protection promise from BB-101 holds.",
-      outcome: "100 % of existing data in the EU region",
-      nz: ["No change to the data model"],
-      dop: ["All existing data migrated, checksums match", "No outage over 5 minutes"],
-      slices: [["Data integrity", "Checksum report"], ["Downtime", "Monitoring during the migration"]],
-      notes: ["Agent writes the migration script and rollback plan.",
-              "Dry run on staging, checksum report under review.",
-              "Production migration over the weekend. The review continues into the next sprint."],
-      learning: ""
-    },
-    "BB-109": {
-      title: "Onboarding in three steps",
-      wette: "A shorter onboarding reduces drop-off before the first receipt.",
-      outcome: "Onboarding completion: from 58 % to over 70 %",
-      nz: ["No new sign-up"],
-      dop: ["Onboarding has at most 3 steps", "Event onboarding_done fires in all variants"],
-      slices: [["Flow", "Screenshot tests"], ["Tracking onboarding_done", "Synthetic tracking test, only 1 point thanks to BB-104"]],
-      notes: ["Session recordings: 40 % drop off at step 4 of 6.",
-              "Onboarding cut to 3 steps, test criterion: completion over 70 %.",
-              "Agent builds the shortened onboarding.",
-              "Review started."],
-      learning: ""
-    }
-  },
-
   topics: {
     allgemein: ["General", "How much longer does classic agile make sense when agents build with us?"],
     p1: ["A few clear processes", "How do you keep people from building past each other with AI?"],
     p2: ["Living documentation", "Who in your team checks what agents write into the documentation?"],
     p3: ["Discovery with appetite", "How do you decide how much an idea is worth to you?"],
     p4: ["Knowing your room to move", "Which change did you last ignore on purpose?"],
-    zyklus: ["The cycle", "Building never stops. Do you still need the sprint as a shared rhythm?"],
-    flow: ["The example sprint", "What would go differently in your team?"]
+    zyklus: ["The cycle", "Building never stops. Do you still need the sprint as a shared rhythm?"]
   }
 };
