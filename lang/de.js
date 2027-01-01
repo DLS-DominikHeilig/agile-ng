@@ -16,8 +16,8 @@ window.AGILE_I18N.de = {
 
     "hero.eyebrow": "Agile Next Generation · Offener Entwurf",
     "hero.title": "Is the new agile an <em>Agile Waterfall</em>?",
-    "hero.lead": "Wie agil bleibt Agile wirklich, wenn Menschen und KI zusammen bauen und sich die Bottlenecks verschieben?",
-    "hero.thesis": "<b>These:</b> Ein Durchlauf ist ein Wasserfall. Viele Durchläufe, die voneinander lernen, sind agil.",
+    "hero.lead": "Wie agil bleibt Agile wirklich, wenn Menschen und KI zusammen bauen und sich Bottlenecks verschieben?",
+    "hero.thesis": "<b>These:</b> Ein Durchlauf ist ein Wasserfall. Viele schnelle Durchläufe, die voneinander lernen, sind agil.",
     "hero.cta2": "Mitdiskutieren",
     "hero.cta1": "Beispiel-Sprint ansehen",
 
@@ -31,7 +31,7 @@ window.AGILE_I18N.de = {
     "pr.more": "Zum Weiterlesen (Englisch):",
     "pr.discuss": "Dazu diskutieren",
 
-    "aco.title": "Kann Agile von Ameisen lernen?",
+    "aco.title": "Wie kann Agile von Ameisen lernen?",
     "aco.lead": "Wie viele Agenten ohne zentrale Steuerung gute Lösungen finden, erforscht die Informatik seit den 90ern: Ant Colony Optimization, kurz ACO.",
     "aco.algo": "Im Algorithmus",
     "aco.agile": "Im Team",

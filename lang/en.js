@@ -14,8 +14,8 @@ window.AGILE_I18N.en = {
 
     "hero.eyebrow": "Agile Next Generation · Open draft",
     "hero.title": "Is the new agile an <em>Agile Waterfall</em>?",
-    "hero.lead": "How agile does agile really stay when people and AI build together and the bottlenecks shift?",
-    "hero.thesis": "<b>Thesis:</b> One pass is a waterfall. Many passes that learn from each other are agile.",
+    "hero.lead": "How agile does agile really stay when people and AI build together and bottlenecks shift?",
+    "hero.thesis": "<b>Thesis:</b> One pass is a waterfall. Many fast passes that learn from each other are agile.",
     "hero.cta2": "Join the discussion",
     "hero.cta1": "See an example sprint",
 
@@ -29,7 +29,7 @@ window.AGILE_I18N.en = {
     "pr.more": "Further reading:",
     "pr.discuss": "Discuss this",
 
-    "aco.title": "Can agile learn from ants?",
+    "aco.title": "How can agile learn from ants?",
     "aco.lead": "Computer science has studied since the 90s how many agents find good solutions without central control: Ant Colony Optimization, or ACO.",
     "aco.algo": "In the algorithm",
     "aco.agile": "In the team",
