@@ -76,7 +76,7 @@ window.AGILE_I18N.de = {
   aco: [
     { title: "Erst der ganze Weg zählt", algo: "Eine Spur entsteht erst nach dem kompletten Weg. Je besser das Ergebnis, desto stärker die Spur.",
       agile: "Bewertet erst nach dem ganzen Durchlauf, und zwar am Ziel. Was funktioniert hat, kommt in die Doku." },
-    { title: "Viele suchen gleichzeitig", algo: "Viele einfache Agenten probieren verschiedene Wege, und manche weichen bewusst ab. So landen nicht alle auf demselben Trampelpfad.",
+    { title: "Viele suchen gleichzeitig", algo: "Viele einfache Agenten probieren verschiedene Wege, und manche weichen bewusst ab. So werden neue Wege erschlossen.",
       agile: "Lasst Agenten zwei bis drei Varianten bauen. Tests sortieren aus, ihr prüft die beste." },
     { title: "Alte Spuren verblassen", algo: "Wege, die niemand mehr nutzt, verlieren an Gewicht.",
       agile: "Was in der Doku niemand mehr bestätigt, prüft ihr neu oder löscht es." }
