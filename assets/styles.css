@@ -76,7 +76,8 @@ section{padding:72px 0}
 .hero .eyebrow{color:var(--tq);margin-bottom:24px}
 .hero h1{max-width:900px}
 .hero h1 em{font-style:normal;color:var(--tq)}
-.hero .lead{max-width:680px;margin:24px 0 40px;color:rgba(255,255,255,.82)}
+.hero .thesis{max-width:600px;margin:0 0 36px;padding-left:20px;border-left:4px solid var(--tq);font-size:18px;line-height:28px}
+.hero .lead{max-width:680px;margin:24px 0 28px;color:rgba(255,255,255,.82)}
 .hero-actions{display:flex;gap:16px;flex-wrap:wrap}
 
 .hero-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:56px;align-items:center}
@@ -93,11 +94,21 @@ section{padding:72px 0}
 .stack .base{padding:12px 16px 16px;border-radius:var(--r-md);background:var(--tq)}
 .stack .base span{display:block;font-size:13px;line-height:18px;font-weight:600}
 .value .why p{margin:0 0 10px}
-.value .more{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin:0 0 12px;font-size:14px;line-height:20px}
-.value .more span{color:var(--text2)}
 @media (min-width:901px){.value:not(:first-child) .tl{display:none}.value{align-items:start}.value .why{padding-top:4px}.value:first-child .why{padding-top:30px}}
 @media (max-width:900px){.value{grid-template-columns:1fr;gap:16px}}
 .discuss-link{align-self:flex-start;background:none;border:0;padding:0;font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;color:var(--n800)}
+
+/* ACO */
+.aco-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+@media (max-width:900px){.aco-grid{grid-template-columns:1fr}}
+.aco{background:var(--n0);color:var(--text);border-radius:var(--r-lg);overflow:hidden;display:flex;flex-direction:column}
+.aco h3{padding:24px 24px 0}
+.aco p{margin:0;padding:12px 24px 20px;color:var(--text2)}
+.aco p span{display:block;font-size:13px;line-height:18px;font-weight:600;margin-bottom:4px}
+.aco .team{background:var(--tq);color:var(--n800);margin-top:auto;padding:16px 24px 20px;font-weight:600}
+.aco-limit{margin-top:40px;max-width:760px}
+.aco-limit p{margin:8px 0 0;color:rgba(255,255,255,.82)}
+.aco-links{margin:24px 0 0;font-size:14px;color:rgba(255,255,255,.75)}
 
 /* flowchart */
 .flow-card{background:var(--n0);border-radius:var(--r-lg);border:1px solid var(--border);padding:24px;box-shadow:var(--shadow)}

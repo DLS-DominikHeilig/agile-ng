@@ -14,7 +14,9 @@ window.AGILE_I18N.en = {
 
     "hero.eyebrow": "Agile Next Generation · Open draft",
     "hero.title": "Is the new agile an <em>Agile Waterfall</em>?",
-    "hero.lead": "With AI the old order is back: find out what is needed, define the outcome and the tests, then build and check. Because one pass takes only days, not months.",
+    "hero.lead": "How agile does agile really stay when people and AI build together and the bottlenecks shift?",
+    "hero.thesis": "<b>Thesis:</b> One pass is a waterfall. Many passes that learn from each other are agile.",
+    "hero.cta2": "Join the discussion",
     "hero.cta1": "See an example sprint",
 
     "pr.title": "The four values need a new foundation",
@@ -29,6 +31,12 @@ window.AGILE_I18N.en = {
     "pr.more": "Further reading:",
     "pr.discuss": "Discuss this",
 
+    "aco.title": "What agile can learn from ACO",
+    "aco.lead": "Computer science has studied since the 90s how many agents find good solutions without central control: Ant Colony Optimization, or ACO.",
+    "aco.algo": "In the algorithm",
+    "aco.agile": "In the team",
+    "aco.limitTitle": "Where the comparison ends",
+    "aco.limit": "In one experiment, ants had two paths of equal length. In the end all of them took the same one, by chance. Teams, too, easily mistake habit for the best solution. And the algorithm knows its goal exactly, while you have to find yours first.",
     "cy.title": "The agile waterfall in a sprint",
     "cy.lead": "Click a step.",
     "cy.ask": "Ask your team",
@@ -125,9 +133,7 @@ window.AGILE_I18N.en = {
 
   principles: [
     { left: "Individuals and interactions", right: "processes and tools", base: "A few clear processes",
-      text: "Ants need no boss. They follow a few rules and shared trails. Your trails are the board and the docs: everyone sees who is working on what, and with which agent.",
-      links: [["Fast Company: ants and meetings", "https://www.fastcompany.com/2681400/ditch-time-wasting-meetings-by-turning-your-office-into-an-ant-colony"],
-              ["The ant algorithm paper, 1991 (PDF)", "https://faculty.washington.edu/paymana/swarm/colorni92-ecal.pdf"]] },
+      text: "The board and the docs are your shared trails: everyone sees who is working on what, and with which agent." },
     { left: "Working software", right: "comprehensive documentation", base: "Living documentation",
       text: "Agents keep it up to date, you check the changes and throw out what is outdated. That gives AI the context it needs to build." },
     { left: "Customer collaboration", right: "contract negotiation", now: "Stakeholder collaboration", base: "Discovery with appetite",
@@ -135,6 +141,16 @@ window.AGILE_I18N.en = {
     { left: "Responding to change", right: "following a plan", base: "Knowing your room to move",
       text: "This stays and matters even more, because AI models, laws and markets keep changing. How far can you change within your own context, and when do you have to go beyond it?" }
   ],
+
+  aco: [
+    { title: "Only the full path counts", algo: "A trail is laid only after the complete path. The better the result, the stronger the trail.",
+      agile: "Judge after the full pass, by the outcome. What worked goes into the docs." },
+    { title: "Many search at once", algo: "Many simple agents try different paths, and some always deviate.",
+      agile: "Let agents build two or three variants. Evals filter them, you check the best one." },
+    { title: "Old trails fade", algo: "Paths nobody uses any more lose weight.",
+      agile: "Whatever nobody confirms in the docs any more, you check again or delete." }
+  ],
+  acoLinks: [["The 1991 paper (PDF)", "https://faculty.washington.edu/paymana/swarm/colorni92-ecal.pdf"], ["Fast Company: ants and meetings", "https://www.fastcompany.com/2681400/ditch-time-wasting-meetings-by-turning-your-office-into-an-ant-colony"]],
 
   flow: {
     backlog: { t: "Backlog", sub: "with discovery",
@@ -304,7 +320,7 @@ window.AGILE_I18N.en = {
   },
 
   topics: {
-    allgemein: ["General", "How precise does a requirement need to be, and when is it waterfall again?"],
+    allgemein: ["General", "How much longer does classic agile make sense when agents build with us?"],
     p1: ["A few clear processes", "How do you keep people from building past each other with AI?"],
     p2: ["Living documentation", "Who in your team checks what agents write into the documentation?"],
     p3: ["Discovery with appetite", "How do you decide how much an idea is worth to you?"],

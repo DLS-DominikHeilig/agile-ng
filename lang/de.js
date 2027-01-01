@@ -16,7 +16,9 @@ window.AGILE_I18N.de = {
 
     "hero.eyebrow": "Agile Next Generation · Offener Entwurf",
     "hero.title": "Is the new agile an <em>Agile Waterfall</em>?",
-    "hero.lead": "Mit KI gilt wieder: erst herausfinden, was gebraucht wird, dann Outcome und Tests festlegen, dann bauen und prüfen. Denn ein Durchlauf dauert nur Tage und nicht Monate.",
+    "hero.lead": "Wie agil bleibt Agile wirklich, wenn Menschen und KI zusammen bauen und sich die Bottlenecks verschieben?",
+    "hero.thesis": "<b>These:</b> Ein Durchlauf ist ein Wasserfall. Viele Durchläufe, die voneinander lernen, sind agil.",
+    "hero.cta2": "Mitdiskutieren",
     "hero.cta1": "Beispiel-Sprint ansehen",
 
     "pr.title": "Die vier Werte brauchen ein neues Fundament",
@@ -31,6 +33,12 @@ window.AGILE_I18N.de = {
     "pr.more": "Zum Weiterlesen (Englisch):",
     "pr.discuss": "Dazu diskutieren",
 
+    "aco.title": "Was Agile von ACO lernen kann",
+    "aco.lead": "Wie viele Agenten ohne zentrale Steuerung gute Lösungen finden, erforscht die Informatik seit den 90ern: Ant Colony Optimization, kurz ACO.",
+    "aco.algo": "Im Algorithmus",
+    "aco.agile": "Im Team",
+    "aco.limitTitle": "Wo der Vergleich aufhört",
+    "aco.limit": "In einem Experiment hatten Ameisen zwei gleich lange Wege. Am Ende liefen alle denselben, aus Zufall. Auch Teams halten Gewohnheit leicht für die beste Lösung. Und der Algorithmus kennt sein Ziel genau, ihr müsst eures erst finden.",
     "cy.title": "Der agile Wasserfall im Sprint",
     "cy.lead": "Klick auf einen Schritt.",
     "cy.ask": "Frage an euer Team",
@@ -127,9 +135,7 @@ window.AGILE_I18N.de = {
 
   principles: [
     { left: "Individuen und Interaktionen", right: "Prozesse und Werkzeuge", base: "Wenige klare Prozesse",
-      text: "Ameisen brauchen keinen Chef. Sie folgen wenigen Regeln und gemeinsamen Spuren. Eure Spuren sind Board und Doku: Alle sehen, wer mit welchem Agenten woran arbeitet.",
-      links: [["Fast Company: Ameisen und Meetings", "https://www.fastcompany.com/2681400/ditch-time-wasting-meetings-by-turning-your-office-into-an-ant-colony"],
-              ["Das Paper zum Ameisenalgorithmus, 1991 (PDF)", "https://faculty.washington.edu/paymana/swarm/colorni92-ecal.pdf"]] },
+      text: "Board und Doku sind eure gemeinsamen Spuren: Alle sehen, wer mit welchem Agenten woran arbeitet." },
     { left: "Funktionierende Software", right: "umfassende Dokumentation", base: "Lebende Dokumentation",
       text: "Agenten halten sie aktuell, ihr prüft die Änderungen und werft Veraltetes raus. So hat die KI den Kontext, den sie zum Bauen braucht." },
     { left: "Zusammenarbeit mit dem Kunden", right: "Vertragsverhandlung", now: "Zusammenarbeit mit Stakeholdern", base: "Discovery mit Appetite",
@@ -137,6 +143,16 @@ window.AGILE_I18N.de = {
     { left: "Reagieren auf Veränderung", right: "das Befolgen eines Plans", base: "Den eigenen Spielraum kennen",
       text: "Das bleibt und wird noch wichtiger, denn KI-Modelle, Gesetze und Markt ändern sich ständig. Wie weit könnt ihr euch im eigenen Umfeld verändern, und wann müsst ihr darüber hinaus?" }
   ],
+
+  aco: [
+    { title: "Erst der ganze Weg zählt", algo: "Eine Spur entsteht erst nach dem kompletten Weg. Je besser das Ergebnis, desto stärker die Spur.",
+      agile: "Bewertet nach dem ganzen Durchlauf und am Outcome. Was funktioniert hat, kommt in die Doku." },
+    { title: "Viele suchen gleichzeitig", algo: "Viele einfache Agenten probieren verschiedene Wege, und manche weichen immer ab.",
+      agile: "Lasst Agenten zwei bis drei Varianten bauen. Evals sortieren aus, ihr prüft die beste." },
+    { title: "Alte Spuren verblassen", algo: "Wege, die niemand mehr nutzt, verlieren an Gewicht.",
+      agile: "Was in der Doku niemand mehr bestätigt, prüft ihr neu oder löscht es." }
+  ],
+  acoLinks: [["Das Paper von 1991 (PDF)", "https://faculty.washington.edu/paymana/swarm/colorni92-ecal.pdf"], ["Fast Company: Ameisen und Meetings", "https://www.fastcompany.com/2681400/ditch-time-wasting-meetings-by-turning-your-office-into-an-ant-colony"]],
 
   flow: {
     backlog: { t: "Backlog", sub: "mit Discovery",
@@ -306,7 +322,7 @@ window.AGILE_I18N.de = {
   },
 
   topics: {
-    allgemein: ["Allgemein", "Wie genau muss eine Anforderung sein, und ab wann ist es wieder Wasserfall?"],
+    allgemein: ["Allgemein", "Wie lange ergibt klassisches Agile noch Sinn, wenn Agenten mitbauen?"],
     p1: ["Wenige klare Prozesse", "Wie verhindert ihr, dass ihr mit KI aneinander vorbeibaut?"],
     p2: ["Lebende Dokumentation", "Wer prüft bei euch, was Agenten in die Dokumentation schreiben?"],
     p3: ["Discovery mit Appetite", "Wie entscheidet ihr, wie viel euch eine Idee wert ist?"],

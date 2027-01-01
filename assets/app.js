@@ -120,9 +120,17 @@ function renderPrinciples() {
       <div class="now"><div class="tl">${esc(u("pr.now"))}</div>
         <div class="stack"><div class="top">${esc(p.now || p.left)}</div><div class="base"><span>${esc(u("pr.carries"))}</span>${esc(p.base)}</div></div></div>
       <div class="why"><p>${esc(p.text)}</p>
-        ${p.links ? `<div class="more"><span>${esc(u("pr.more"))}</span>${p.links.map(([t, h]) => `<a href="${esc(h)}" target="_blank" rel="noopener">${esc(t)}</a>`).join("")}</div>` : ""}
         <button class="discuss-link" data-topic="${PRINCIPLE_IDS[i]}">${esc(u("pr.discuss"))}</button></div>
     </article>`).join("");
+}
+
+/* ===== ACO ===== */
+function renderAco() {
+  $("#aco-cards").innerHTML = L().aco.map(c => `
+    <article class="aco"><h3 class="h3">${esc(c.title)}</h3>
+      <p><span>${esc(u("aco.algo"))}</span>${esc(c.algo)}</p>
+      <p class="team"><span>${esc(u("aco.agile"))}</span>${esc(c.agile)}</p></article>`).join("");
+  $("#aco-links").innerHTML = esc(u("pr.more")) + " " + L().acoLinks.map(([t, h]) => `<a href="${esc(h)}" target="_blank" rel="noopener">${esc(t)}</a>`).join(" · ");
 }
 
 /* ===== Zyklus ===== */
@@ -335,7 +343,7 @@ $("#hypo").onclick = () => {
 
 /* ===== Start ===== */
 function renderAll() {
-  applyStatic(); renderWaterfall(); renderPrinciples(); renderFlow(); renderLegend(); renderBoard(false); renderTopics();
+  applyStatic(); renderWaterfall(); renderPrinciples(); renderAco(); renderFlow(); renderLegend(); renderBoard(false); renderTopics();
   if (openId) openTicket(openId, true);
 }
 renderAll();

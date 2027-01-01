@@ -8,10 +8,11 @@ Ein offener Entwurf zum Mitdiskutieren, auf Deutsch und Englisch.
 ## Inhalt der Seite
 
 1. **Was sich ändert:** die vier Werte des Agilen Manifests, 2001 und mit KI
-2. **Zyklus:** Scrum mit KI, klickbares Diagramm mit einer Frage ans Team pro Schritt
-3. **Zitat:** Steve Blank zum MVP
-4. **Beispiel-Sprint:** ein Sprint des erfundenen Produkts *Belegbox* mit 9 Tickets, Tag für Tag abspielbar
-5. **Diskussion:** Zitat von Roman Pichler und ein öffentlicher Thread pro Thema über GitHub Discussions (giscus), optional Inline-Kommentare über Hypothesis
+2. **ACO:** was Agile von Ant Colony Optimization lernen kann, und wo der Vergleich aufhört
+3. **Zyklus:** Scrum mit KI, klickbares Diagramm mit einer Frage ans Team pro Schritt
+4. **Zitat:** Steve Blank zum MVP
+5. **Beispiel-Sprint:** ein Sprint des erfundenen Produkts *Belegbox* mit 9 Tickets, Tag für Tag abspielbar
+6. **Diskussion:** Zitat von Roman Pichler und ein öffentlicher Thread pro Thema über GitHub Discussions (giscus), optional Inline-Kommentare über Hypothesis
 
 ## Aufbau
 
