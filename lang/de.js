@@ -20,7 +20,7 @@ window.AGILE_I18N.de = {
     "hero.cta2": "Mitdiskutieren",
 
     "pr.title": "Brauchen die agilen Werte ein neues Fundament?",
-    "pr.lead": "Ein Framework, das darauf basiert, dass Bauen teuer ist, verliert mit KI zunehmend seinen Zweck. Frameworks helfen aber nach wie vor, Stakeholder, Ziele und Ergebnisse in einer Organisation zusammenzubringen. Wir fragen uns: Was muss ein agiles Framework mit KI abbilden?",
+    "pr.lead": "Ein Framework, das darauf basiert, dass Bauen teuer ist, verfehlt mit KI zunehmend seinen Zweck. Frameworks helfen aber nach wie vor, Stakeholder, Ziele und Ergebnisse in einer Organisation zusammenzubringen. Wir fragen uns: Was muss ein agiles Framework mit KI abbilden?",
     "pr.over": "mehr als",
     "pr.carries": "Fundament",
     "wf.aria": "Ablauf als Wasserfall: Discovery, Goals, Build, Review. Aus dem Review entsteht das Increment, danach geht es von vorn los",
