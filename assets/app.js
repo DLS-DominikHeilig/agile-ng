@@ -78,7 +78,7 @@ function setLang(l) {
   if (!window.AGILE_I18N[l] || l === lang) return;
   lang = l;
   try { localStorage.setItem("agileng-lang", l); } catch (e) {}
-  const url = new URL(location.href); url.searchParams.set("lang", l); history.replaceState(null, "", url);
+  try { const url = new URL(location.href); url.searchParams.set("lang", l); history.replaceState(null, "", url); } catch (e) {}
   renderAll();
 }
 
@@ -180,12 +180,6 @@ function renderLegend() {
   const types = L().types;
   $("#legend").innerHTML = `<b style="color:#222">${esc(u("fl.legend"))}</b>` +
     Object.keys(types).map(k => `<span>${typeDot(k)}${esc(types[k])}</span>`).join("");
-  const lab = u("fl.capLabels");
-  $("#capplan").innerHTML = `<div style="width:50%;background:var(--blue)">${lab.produkt} 50 %</div><div style="width:25%;background:var(--tq)">${lab.experiment} 25 %</div><div style="width:25%;background:var(--n100)">${lab.harness} 25 %</div>`;
-  const cnt = { produkt: 0, experiment: 0, harness: 0, bugfix: 0 }; TICKETS.forEach(t => cnt[t.type]++);
-  const n = TICKETS.length, bg = { produkt: "var(--blue)", experiment: "var(--tq)", harness: "var(--n100)", bugfix: "var(--red)" };
-  $("#capist").innerHTML = Object.keys(cnt).filter(k => cnt[k]).map(k =>
-    `<div style="width:${cnt[k] / n * 100}%;background:${bg[k]};color:${k === "bugfix" ? "#fff" : "#222"}">${lab[k]} ${Math.round(cnt[k] / n * 100)} %</div>`).join("");
 }
 function chipsFor(t, stage) {
   const c = [];
@@ -235,18 +229,6 @@ function renderBoard(animate) {
   const rp = by.verify.reduce((a, t) => a + (t.rp || 0), 0);
   setMeter("#m-disc", by.discovery.length, 3); setMeter("#m-build", by.build.length, 5); setMeter("#m-verify", rp, 13);
 
-  const decided = TICKETS.filter(t => { const s = stageAt(t, d); return s && s[1] === "learn"; });
-  const kills = decided.filter(t => t.decision === "verwerfen").length;
-  const qAges = by.verify.map(t => d - enteredAt(t, d) + 1);
-  const ttd = decided.map(t => enteredAt(t, d) - t.steps[0][0] + 1);
-  const fmt = n => n.toLocaleString(lang, { maximumFractionDigits: 1, minimumFractionDigits: 1 });
-  const avg = a => a.length ? fmt(a.reduce((x, y) => x + y, 0) / a.length) + " " + u("sig.dayUnit") : "–";
-  $("#signals").innerHTML = [
-    [u("sig.kill"), decided.length ? Math.round(kills / decided.length * 100) + " %" : "–", u("sig.killSub", { k: kills, n: decided.length })],
-    [u("sig.queue"), avg(qAges), u("sig.queueSub", { n: qAges.length })],
-    [u("sig.ttd"), avg(ttd), u("sig.ttdSub")],
-    [u("sig.learn"), String(decided.filter(t => tx(t.id).learning).length), u("sig.learnSub")]
-  ].map(s => `<div class="signal"><div class="lbl">${esc(s[0])}</div><div class="val">${esc(s[1])}</div><div class="sub">${esc(s[2])}</div></div>`).join("");
 }
 function setMeter(sel, v, max) {
   const m = $(sel); m.querySelector(".val").textContent = `${v} / ${max}`;

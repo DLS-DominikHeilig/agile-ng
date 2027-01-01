@@ -38,7 +38,7 @@ window.AGILE_I18N.de = {
     "aco.algo": "Im Algorithmus",
     "aco.agile": "Im Team",
     "aco.limitTitle": "Wo der Vergleich aufhört",
-    "aco.limit": "In einem Experiment hatten Ameisen zwei gleich lange Wege. Am Ende liefen alle denselben, aus Zufall. Auch Teams halten Gewohnheit leicht für die beste Lösung. Und der Algorithmus kennt sein Ziel genau, ihr müsst eures erst finden.",
+    "aco.limit": "In einem Experiment hatten Ameisen zwei gleich lange Wege. Am Ende liefen alle denselben, aus Zufall (Dorigo und Stützle, „Ant Colony Optimization“). Auch Teams halten Gewohnheit leicht für die beste Lösung. Und der Algorithmus kennt sein Ziel genau, ihr müsst eures erst finden.",
     "cy.title": "Der agile Wasserfall im Sprint",
     "cy.lead": "Klick auf einen Schritt.",
     "cy.ask": "Frage an euer Team",
@@ -63,8 +63,6 @@ window.AGILE_I18N.de = {
     "fl.wip5": "WIP-Limit 5",
     "fl.rpVerify": "Review Points in Verify",
     "fl.limit13": "Limit 13",
-    "fl.capPlan": "Kapazität: Plan",
-    "fl.capIs": "Ist im Sprint",
     "fl.legend": "Ticketart:",
     "fl.backlog": "Noch im Backlog:",
     "fl.backlogEmpty": "Backlog: alle Sprint-Tickets gezogen",
@@ -74,22 +72,12 @@ window.AGILE_I18N.de = {
     "fl.open": "öffnen",
     "fl.noPoints": "keine Punkte",
     "fl.evals": "Evals",
-    "fl.capLabels": { produkt: "Produkt", experiment: "Exp.", harness: "Technik", bugfix: "Bug" },
 
     "col.discovery": ["Discovery", "Lohnt sich das? WIP 3", "Appetite S / M / L"],
     "col.build": ["Build", "nur mit Testkriterien, WIP 5", "keine Punkte"],
     "col.verify": ["Verify", "inkl. Experimente, max. 13 Punkte", "Review Points"],
     "col.learn": ["Learn", "Was haben wir gelernt?", "Entscheidung"],
 
-    "sig.kill": "Verworfene Ideen",
-    "sig.killSub": "{k} von {n} entschiedenen Tickets",
-    "sig.queue": "Wartezeit in der Prüfung",
-    "sig.queueSub": "Ø Tage in Verify, {n} Tickets",
-    "sig.ttd": "Zeit bis Entscheidung",
-    "sig.ttdSub": "Ø Tage vom Start bis Learn",
-    "sig.learn": "Dokumentierte Learnings",
-    "sig.learnSub": "im Ticket nachlesbar",
-    "sig.dayUnit": "T",
 
     "dr.close": "Schließen",
     "dr.onDay": "Tag {d}:",
@@ -113,9 +101,6 @@ window.AGILE_I18N.de = {
     "dr.pending": "Steht noch aus. Spiel den Sprint weiter ab.",
     "dr.nextSprint": "Läuft in den nächsten Sprint.",
 
-    "q1.text": "MVPs waren auch kein verlässlicher Beleg mehr für Customer Discovery, kritisches Denken, das Testen von Hypothesen, Product/Market Fit oder auch nur Engagement.",
-    "q1.by": '<b>Steve Blank</b> über seinen Gründungskurs, nachdem Teams ihre Produkte mit KI bauen konnten. <a href="https://steveblank.com/2026/09/25/ai-killed-the-mvp-long-live-the-iup/">Zum Artikel</a> (Englisch, eigene Übersetzung)',
-    "q1.so": "Ein geprüftes Feature funktioniert. Ob es jemand braucht, erfahrt ihr nur von Kund:innen.",
     "q2.text": "Sind Sprints noch hilfreich, wenn Software in wenigen Stunden entwickelt und ausgeliefert werden kann?",
     "q2.by": '<b>Roman Pichler</b>, „Is Scrum Still Relevant for Product Managers?“, Dezember 2026 (eigene Übersetzung). <a href="https://www.romanpichler.com/blog/">Zu seinem Blog</a>',
 
@@ -127,7 +112,7 @@ window.AGILE_I18N.de = {
     "di.hypoNote": "Lädt die Annotations-Leiste von Hypothesis. Markiere dann einen Satz und kommentiere ihn öffentlich.",
     "di.hypoOn": "Inline-Kommentare aktiv",
     "di.hypoOnNote": "Die Leiste erscheint rechts am Bildschirmrand. Text markieren und „Annotate“ wählen.",
-    "di.setup": '<b>Kommentare sind noch nicht freigeschaltet.</b> So geht es (einmalig, ca. 5 Minuten):<ol><li>Im Repo <code>{repo}</code> unter Settings › Features die <b>Discussions</b> aktivieren und eine Kategorie „{cat}“ (Typ: Announcement) anlegen.</li><li>Die <b>giscus-App</b> für das Repo installieren: github.com/apps/giscus</li><li>Auf giscus.app das Repo eintragen und <code>repoId</code> und <code>categoryId</code> kopieren.</li><li>Beide Werte in <code>assets/app.js</code> bei <code>GISCUS</code> einsetzen.</li></ol>Danach bekommt jedes Thema hier automatisch einen eigenen Thread, für beide Sprachen gemeinsam.',
+    "di.setup": "Die Kommentare sind bald freigeschaltet. Überlegt euch bis dahin schon mal eure Antwort auf die Frage oben.",
 
     "ft.left": "Agile Next Generation · offener Entwurf, Stand Dezember 2026",
     "ft.right": "Belegbox und alle Tickets sind erfunden."

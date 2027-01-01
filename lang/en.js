@@ -36,7 +36,7 @@ window.AGILE_I18N.en = {
     "aco.algo": "In the algorithm",
     "aco.agile": "In the team",
     "aco.limitTitle": "Where the comparison ends",
-    "aco.limit": "In one experiment, ants had two paths of equal length. In the end all of them took the same one, by chance. Teams, too, easily mistake habit for the best solution. And the algorithm knows its goal exactly, while you have to find yours first.",
+    "aco.limit": "In one experiment, ants had two paths of equal length. In the end all of them took the same one, by chance (Dorigo and Stützle, “Ant Colony Optimization”). Teams, too, easily mistake habit for the best solution. And the algorithm knows its goal exactly, while you have to find yours first.",
     "cy.title": "The agile waterfall in a sprint",
     "cy.lead": "Click a step.",
     "cy.ask": "Ask your team",
@@ -61,8 +61,6 @@ window.AGILE_I18N.en = {
     "fl.wip5": "WIP limit 5",
     "fl.rpVerify": "Review Points in Verify",
     "fl.limit13": "Limit 13",
-    "fl.capPlan": "Capacity: plan",
-    "fl.capIs": "actual in sprint",
     "fl.legend": "Ticket type:",
     "fl.backlog": "Still in backlog:",
     "fl.backlogEmpty": "Backlog: all sprint tickets pulled",
@@ -72,22 +70,12 @@ window.AGILE_I18N.en = {
     "fl.open": "open",
     "fl.noPoints": "no points",
     "fl.evals": "Evals",
-    "fl.capLabels": { produkt: "Product", experiment: "Exp.", harness: "Tech", bugfix: "Bug" },
 
     "col.discovery": ["Discovery", "Is it worth it? WIP 3", "Appetite S / M / L"],
     "col.build": ["Build", "only with test criteria, WIP 5", "no points"],
     "col.verify": ["Verify", "incl. experiments, max. 13 points", "Review Points"],
     "col.learn": ["Learn", "What did we learn?", "Decision"],
 
-    "sig.kill": "Discarded ideas",
-    "sig.killSub": "{k} of {n} decided tickets",
-    "sig.queue": "Waiting time in Verify",
-    "sig.queueSub": "avg. days in Verify, {n} tickets",
-    "sig.ttd": "Time to decision",
-    "sig.ttdSub": "avg. days from start to Learn",
-    "sig.learn": "Documented learnings",
-    "sig.learnSub": "documented in the ticket",
-    "sig.dayUnit": "d",
 
     "dr.close": "Close",
     "dr.onDay": "Day {d}:",
@@ -111,9 +99,6 @@ window.AGILE_I18N.en = {
     "dr.pending": "Still open. Keep playing the sprint.",
     "dr.nextSprint": "Carries over into the next sprint.",
 
-    "q1.text": "MVPs were also no longer reliable evidence of customer discovery, critical thinking, hypothesis testing, product/market fit or even commitment.",
-    "q1.by": '<b>Steve Blank</b> on his startup class, once teams could build their products with AI. <a href="https://steveblank.com/2026/09/25/ai-killed-the-mvp-long-live-the-iup/">Read the article</a>',
-    "q1.so": "A checked feature works. Only customers can tell you whether anyone needs it.",
     "q2.text": "Are sprints still helpful when software can be developed and deployed in a few hours?",
     "q2.by": '<b>Roman Pichler</b>, “Is Scrum Still Relevant for Product Managers?”, December 2026. <a href="https://www.romanpichler.com/blog/">Visit his blog</a>',
 
@@ -125,7 +110,7 @@ window.AGILE_I18N.en = {
     "di.hypoNote": "Loads the Hypothesis annotation sidebar. Then highlight a sentence and comment on it publicly.",
     "di.hypoOn": "Inline comments on",
     "di.hypoOnNote": "The sidebar appears on the right edge of the screen. Highlight text and choose “Annotate”.",
-    "di.setup": '<b>Comments are not switched on yet.</b> One-time setup, about 5 minutes:<ol><li>In the repo <code>{repo}</code>, go to Settings › Features, enable <b>Discussions</b> and create a category “{cat}” (type: Announcement).</li><li>Install the <b>giscus app</b> for the repo: github.com/apps/giscus</li><li>Enter the repo on giscus.app and copy <code>repoId</code> and <code>categoryId</code>.</li><li>Paste both values into <code>GISCUS</code> in <code>assets/app.js</code>.</li></ol>After that, every topic here gets its own thread, shared across both languages.',
+    "di.setup": "Comments will open soon. Until then, think about your answer to the question above.",
 
     "ft.left": "Agile Next Generation · open draft, December 2026",
     "ft.right": "Receiptbox and all tickets are made up."

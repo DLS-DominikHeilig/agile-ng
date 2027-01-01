@@ -144,7 +144,6 @@ section{padding:72px 0}
 :lang(en) .quote blockquote::after{content:"”"}
 .quote figcaption{margin-top:20px;font-size:14px;color:rgba(255,255,255,.75)}
 .quote figcaption b{color:#fff}
-.quote-so{margin:32px 0 0;padding-left:20px;border-left:4px solid var(--tq);font-size:20px;line-height:30px;max-width:680px}
 .quote-sm{margin-bottom:40px}
 .quote-sm blockquote{font-size:24px;line-height:34px}
 .quote-sm figcaption{margin-top:12px}
@@ -162,8 +161,7 @@ section{padding:72px 0}
 .events ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
 .events li{display:flex;gap:10px;align-items:baseline}
 .events li b{font-size:13px;white-space:nowrap}
-.meters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-bottom:16px}
-@media (max-width:900px){.meters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.meters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:16px}
 @media (max-width:600px){.meters{grid-template-columns:1fr}.board{grid-template-columns:1fr}.col{min-height:0}.zone{min-height:48px}}
 .meter{background:var(--n0);border:1px solid var(--border);border-radius:var(--r-lg);padding:14px 16px}
 .meter .lbl{font-size:13px;color:var(--text2);font-weight:600;display:flex;justify-content:space-between}
@@ -196,14 +194,6 @@ section{padding:72px 0}
 .card.fresh{border-color:var(--tq);box-shadow:0 0 0 3px rgba(0,243,218,.35)}
 .legend{display:flex;gap:16px;flex-wrap:wrap;margin:0 0 16px;font-size:13px;color:var(--text2);align-items:center}
 .legend span{display:inline-flex;gap:6px;align-items:center}
-.cap{display:flex;height:28px;border-radius:var(--r-md);overflow:hidden;font-size:12px;font-weight:600;margin-bottom:6px}
-.cap div{display:flex;align-items:center;padding:0 6px;font-size:11px;white-space:nowrap;overflow:hidden}
-.signals{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:24px}
-@media (max-width:900px){.signals{grid-template-columns:repeat(2,1fr)}}
-.signal{background:var(--n800);color:#fff;border-radius:var(--r-lg);padding:20px}
-.signal .lbl{font-size:13px;color:rgba(255,255,255,.7);font-weight:600}
-.signal .val{font-size:32px;font-weight:800;line-height:40px;margin-top:4px;color:var(--tq)}
-.signal .sub{font-size:13px;color:rgba(255,255,255,.7)}
 
 /* drawer */
 .scrim{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:60;opacity:0;pointer-events:none;transition:opacity .2s}
