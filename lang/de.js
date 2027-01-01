@@ -19,7 +19,7 @@ window.AGILE_I18N.de = {
     "hero.thesis": "<b>These:</b> Ein Durchlauf ist ein Wasserfall. Viele schnelle Durchläufe, die voneinander lernen, sind agil.",
     "hero.cta2": "Mitdiskutieren",
 
-    "pr.title": "Die agilen Werte brauchen ein neues Fundament",
+    "pr.title": "Brauchen die agilen Werte ein neues Fundament?",
     "pr.lead": "Die KI baut schnell, aber sie fragt nicht nach. Was sie wissen muss, müsst ihr vorher klären und aufschreiben.",
     "pr.over": "mehr als",
     "pr.carries": "Fundament",
