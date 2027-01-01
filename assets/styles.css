@@ -86,7 +86,6 @@ section{padding:72px 0}
 
 /* vier Werte: 2001 und heute */
 .value{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:32px;align-items:center;padding:28px 0;border-top:1px solid var(--border)}
-.value .tl{font-size:13px;line-height:18px;font-weight:600;color:var(--text2);margin-bottom:8px}
 .value .then{color:var(--text2);font-size:17px;line-height:26px}
 .value .then b{display:block;color:var(--text)}
 .stack{text-align:center;font-weight:800;font-size:18px;line-height:24px}
@@ -94,7 +93,7 @@ section{padding:72px 0}
 .stack .base{padding:12px 16px 16px;border-radius:var(--r-md);background:var(--tq)}
 .stack .base span{display:block;font-size:13px;line-height:18px;font-weight:600}
 .value .why p{margin:0 0 10px}
-@media (min-width:901px){.value:not(:first-child) .tl{display:none}.value{align-items:start}.value .why{padding-top:4px}.value:first-child .why{padding-top:30px}}
+@media (min-width:901px){.value{align-items:start}.value .why{padding-top:4px}}
 @media (max-width:900px){.value{grid-template-columns:1fr;gap:16px}}
 .discuss-link{align-self:flex-start;background:none;border:0;padding:0;font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;color:var(--n800)}
 

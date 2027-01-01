@@ -23,8 +23,6 @@ window.AGILE_I18N.de = {
 
     "pr.title": "Die agilen Werte brauchen ein neues Fundament",
     "pr.lead": "Die KI baut schnell, aber sie fragt nicht nach. Was sie wissen muss, müsst ihr vorher klären und aufschreiben.",
-    "pr.then": "Agiles Manifest, 2001",
-    "pr.now": "Mit KI",
     "pr.over": "mehr als",
     "pr.carries": "Fundament",
     "wf.aria": "Ablauf als Wasserfall: Discovery, Goals, Build, Review. Aus dem Review entsteht das Increment, danach geht es von vorn los",

@@ -118,9 +118,8 @@ function renderWaterfall() {
 function renderPrinciples() {
   $("#manifest").innerHTML = L().principles.map((p, i) => `
     <article class="value">
-      <div class="then"><div class="tl">${esc(u("pr.then"))}</div><b>${esc(p.left)}</b> ${esc(u("pr.over"))} ${esc(p.right)}</div>
-      <div class="now"><div class="tl">${esc(u("pr.now"))}</div>
-        <div class="stack"><div class="top">${esc(p.now || p.left)}</div><div class="base"><span>${esc(u("pr.carries"))}</span>${esc(p.base)}</div></div></div>
+      <div class="then"><b>${esc(p.left)}</b> ${esc(u("pr.over"))} ${esc(p.right)}</div>
+      <div class="now"><div class="stack"><div class="top">${esc(p.now || p.left)}</div><div class="base"><span>${esc(u("pr.carries"))}</span>${esc(p.base)}</div></div></div>
       <div class="why"><p>${esc(p.text)}</p>
         <button class="discuss-link" data-topic="${PRINCIPLE_IDS[i]}">${esc(u("pr.discuss"))}</button></div>
     </article>`).join("");

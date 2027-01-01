@@ -21,8 +21,6 @@ window.AGILE_I18N.en = {
 
     "pr.title": "The agile values need a new foundation",
     "pr.lead": "AI builds fast, but it does not ask questions. Whatever it needs to know, you have to settle and write down first.",
-    "pr.then": "Agile Manifesto, 2001",
-    "pr.now": "With AI",
     "pr.over": "over",
     "pr.carries": "Foundation",
     "wf.aria": "The flow as a waterfall: discovery, goals, build, review. The review leads to the increment, then it starts again",
