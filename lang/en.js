@@ -74,7 +74,7 @@ window.AGILE_I18N.en = {
   aco: [
     { title: "Only the full path counts", algo: "A trail is laid only after the complete path. The better the result, the stronger the trail.",
       agile: "Judge only after the full pass, and by the goal. What worked goes into the docs." },
-    { title: "Many search at once", algo: "Many simple agents try different paths, and some always deviate.",
+    { title: "Many search at once", algo: "Many simple agents try different paths, and some deviate on purpose. That way they don’t all end up on the same beaten path.",
       agile: "Let agents build two or three variants. Tests filter them, you check the best one." },
     { title: "Old trails fade", algo: "Paths nobody uses any more lose weight.",
       agile: "Whatever nobody confirms in the docs any more, you check again or delete." }
