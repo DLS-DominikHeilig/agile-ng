@@ -27,7 +27,8 @@ window.AGILE_I18N.de = {
     "pr.carries": "Fundament",
     "wf.aria": "Ablauf als Wasserfall: Discovery, Outcome und Evals, Build, Prüfen, danach von vorn",
     "wf.steps": ["Discovery", "Outcome & Evals", "Build", "Prüfen"],
-    "wf.loop": "nach Tagen von vorn",
+    "wf.loop": ["nach Tagen von vorn,", "mehrere parallel"],
+    "pr.more": "Zum Weiterlesen (Englisch):",
     "pr.discuss": "Dazu diskutieren",
 
     "cy.title": "Der agile Wasserfall im Sprint",
@@ -125,10 +126,12 @@ window.AGILE_I18N.de = {
   },
 
   principles: [
-    { left: "Individuen und Interaktionen", right: "Prozesse und Werkzeuge", base: "Klare Prozesse",
-      text: "Ameisen brauchen keinen Chef, sie folgen gemeinsamen Spuren. So organisiert sich auch ein Team: Alle sehen, wer mit welchem Agenten woran arbeitet." },
+    { left: "Individuen und Interaktionen", right: "Prozesse und Werkzeuge", base: "Wenige klare Prozesse",
+      text: "Ameisen brauchen keinen Chef. Sie folgen wenigen Regeln und gemeinsamen Spuren. Eure Spuren sind Board und Doku: Alle sehen, wer mit welchem Agenten woran arbeitet.",
+      links: [["Fast Company: Ameisen und Meetings", "https://www.fastcompany.com/2681400/ditch-time-wasting-meetings-by-turning-your-office-into-an-ant-colony"],
+              ["Das Paper zum Ameisenalgorithmus, 1991 (PDF)", "https://faculty.washington.edu/paymana/swarm/colorni92-ecal.pdf"]] },
     { left: "Funktionierende Software", right: "umfassende Dokumentation", base: "Lebende Dokumentation",
-      text: "Agenten halten sie aktuell, ihr prüft die Änderungen. So sehen alle, was gilt, und die KI hat den Kontext, den sie zum Bauen braucht." },
+      text: "Agenten halten sie aktuell, ihr prüft die Änderungen und werft Veraltetes raus. So hat die KI den Kontext, den sie zum Bauen braucht." },
     { left: "Zusammenarbeit mit dem Kunden", right: "Vertragsverhandlung", now: "Zusammenarbeit mit Stakeholdern", base: "Discovery mit Appetite",
       text: "Ihr sprecht mit Nutzer:innen, Auftraggeber:innen und Expert:innen. Anfragen, Analytics, Markt und eigene Ideen fließen laufend dazu. Dann entscheidet ihr, wie viel es euch wert ist: euer Appetite." },
     { left: "Reagieren auf Veränderung", right: "das Befolgen eines Plans", base: "Den eigenen Spielraum kennen",
@@ -140,7 +143,7 @@ window.AGILE_I18N.de = {
       d: "Hier stehen Annahmen, die ihr in der Discovery testet, bevor gebaut wird. Die Strategie prüft ihr laufend mit: Was nicht mehr zum Produktziel passt, fliegt raus.",
       ask: "Wie viel Zeit ist uns die Antwort wert?" },
     planning: { t: "Planning", sub: "Outcome & Evals",
-      d: "Pro Ticket legt ihr das Outcome fest und die Evals, also die Tests, an denen ihr das Ergebnis prüft. Den Aufwand fürs Prüfen schätzt ihr in Review Points.",
+      d: "Pro Ticket legt ihr ein gemeinsames Outcome fest und die Evals, also die Tests, an denen ihr das Ergebnis prüft. Den Aufwand fürs Prüfen schätzt ihr in Review Points.",
       ask: "Woran erkennen wir, dass es funktioniert?" },
     build: { t: "Build", sub: "KI baut",
       d: "Die KI baut in kleinen Teilschritten, die Devs entscheiden über die Technik. Wenn sich die Prüfung staut, fangt ihr nichts Neues an.",
@@ -155,7 +158,7 @@ window.AGILE_I18N.de = {
       d: "Ihr schaut, wo das Prüfen lange gedauert hat. Daraus wird eine Technik-Aufgabe, zum Beispiel ein automatischer Test.",
       ask: "Wo hat uns die KI getäuscht?" },
     next: { t: "Nächster Sprint", sub: "",
-      d: "Learnings und Technik-Aufgaben landen im Backlog.",
+      d: "Was funktioniert hat, kommt in die Doku. Was offen ist, kommt in den Backlog.",
       ask: "Was wissen wir jetzt, das wir vor zwei Wochen nicht wussten?" }
   },
 
@@ -304,11 +307,11 @@ window.AGILE_I18N.de = {
 
   topics: {
     allgemein: ["Allgemein", "Wie genau muss eine Anforderung sein, und ab wann ist es wieder Wasserfall?"],
-    p1: ["Klare Prozesse", "Wie verhindert ihr, dass ihr mit KI aneinander vorbeibaut?"],
+    p1: ["Wenige klare Prozesse", "Wie verhindert ihr, dass ihr mit KI aneinander vorbeibaut?"],
     p2: ["Lebende Dokumentation", "Wer prüft bei euch, was Agenten in die Dokumentation schreiben?"],
     p3: ["Discovery mit Appetite", "Wie entscheidet ihr, wie viel euch eine Idee wert ist?"],
     p4: ["Den eigenen Spielraum kennen", "Welche Veränderung habt ihr zuletzt bewusst ignoriert?"],
-    zyklus: ["Der Zyklus", "Braucht ihr den Sprint noch?"],
+    zyklus: ["Der Zyklus", "Gebaut wird laufend. Braucht ihr den Sprint noch als gemeinsamen Takt?"],
     flow: ["Der Beispiel-Sprint", "Was würde in eurem Team anders laufen?"]
   }
 };

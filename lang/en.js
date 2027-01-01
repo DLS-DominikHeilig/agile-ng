@@ -25,7 +25,8 @@ window.AGILE_I18N.en = {
     "pr.carries": "Foundation",
     "wf.aria": "The flow as a waterfall: discovery, outcome and evals, build, check, then start again",
     "wf.steps": ["Discovery", "Outcome & evals", "Build", "Check"],
-    "wf.loop": "start again after days",
+    "wf.loop": ["start again after days,", "several in parallel"],
+    "pr.more": "Further reading:",
     "pr.discuss": "Discuss this",
 
     "cy.title": "The agile waterfall in a sprint",
@@ -123,10 +124,12 @@ window.AGILE_I18N.en = {
   },
 
   principles: [
-    { left: "Individuals and interactions", right: "processes and tools", base: "Clear processes",
-      text: "Ants need no boss, they follow shared trails. A team can organize itself the same way: everyone sees who is working on what, and with which agent." },
+    { left: "Individuals and interactions", right: "processes and tools", base: "A few clear processes",
+      text: "Ants need no boss. They follow a few rules and shared trails. Your trails are the board and the docs: everyone sees who is working on what, and with which agent.",
+      links: [["Fast Company: ants and meetings", "https://www.fastcompany.com/2681400/ditch-time-wasting-meetings-by-turning-your-office-into-an-ant-colony"],
+              ["The ant algorithm paper, 1991 (PDF)", "https://faculty.washington.edu/paymana/swarm/colorni92-ecal.pdf"]] },
     { left: "Working software", right: "comprehensive documentation", base: "Living documentation",
-      text: "Agents keep it up to date, you check the changes. Everyone can see what applies, and AI has the context it needs to build." },
+      text: "Agents keep it up to date, you check the changes and throw out what is outdated. That gives AI the context it needs to build." },
     { left: "Customer collaboration", right: "contract negotiation", now: "Stakeholder collaboration", base: "Discovery with appetite",
       text: "You talk to users, clients and experts. Requests, analytics, the market and your own ideas keep flowing in. Then you decide how much it is worth to you: your appetite." },
     { left: "Responding to change", right: "following a plan", base: "Knowing your room to move",
@@ -138,7 +141,7 @@ window.AGILE_I18N.en = {
       d: "This holds assumptions that you test in discovery before anything is built. You keep checking the strategy too: anything that no longer fits the product goal goes out.",
       ask: "How much time is the answer worth to us?" },
     planning: { t: "Planning", sub: "outcome & evals",
-      d: "For each ticket you define the outcome and the evals, meaning the tests you check the result against. You estimate the checking effort in Review Points.",
+      d: "For each ticket you define one shared outcome and the evals, meaning the tests you check the result against. You estimate the checking effort in Review Points.",
       ask: "How will we know that it works?" },
     build: { t: "Build", sub: "AI builds",
       d: "The AI builds in small steps, the developers decide on the technology. When checking piles up, you start nothing new.",
@@ -153,7 +156,7 @@ window.AGILE_I18N.en = {
       d: "You look at where checking took long. That becomes a tech task, for example an automated test.",
       ask: "Where did the AI fool us?" },
     next: { t: "Next sprint", sub: "",
-      d: "Learnings and tech tasks go into the backlog.",
+      d: "What worked goes into the docs. What is still open goes into the backlog.",
       ask: "What do we know now that we did not know two weeks ago?" }
   },
 
@@ -302,11 +305,11 @@ window.AGILE_I18N.en = {
 
   topics: {
     allgemein: ["General", "How precise does a requirement need to be, and when is it waterfall again?"],
-    p1: ["Clear processes", "How do you keep people from building past each other with AI?"],
+    p1: ["A few clear processes", "How do you keep people from building past each other with AI?"],
     p2: ["Living documentation", "Who in your team checks what agents write into the documentation?"],
     p3: ["Discovery with appetite", "How do you decide how much an idea is worth to you?"],
     p4: ["Knowing your room to move", "Which change did you last ignore on purpose?"],
-    zyklus: ["The cycle", "Do you still need the sprint?"],
+    zyklus: ["The cycle", "Building never stops. Do you still need the sprint as a shared rhythm?"],
     flow: ["The example sprint", "What would go differently in your team?"]
   }
 };

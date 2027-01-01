@@ -108,7 +108,7 @@ function renderWaterfall() {
   });
   const lx = 10 + (steps.length - 1) * dx, ly = 10 + (steps.length - 1) * dy + h / 2;
   s += `<path d="M${lx} ${ly} H50 V${10 + h + 4}" fill="none" stroke="#00f3da" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#wfl)"/>`;
-  s += `<text x="62" y="${ly + 26}" font-size="15" font-weight="600" fill="#00f3da">${esc(u("wf.loop"))}</text>`;
+  u("wf.loop").forEach((t, i) => { s += `<text x="62" y="${ly + 24 + i * 20}" font-size="15" font-weight="600" fill="#00f3da">${esc(t)}</text>`; });
   $("#wfsvg").innerHTML = s; $("#wfsvg").setAttribute("aria-label", u("wf.aria"));
 }
 
@@ -120,6 +120,7 @@ function renderPrinciples() {
       <div class="now"><div class="tl">${esc(u("pr.now"))}</div>
         <div class="stack"><div class="top">${esc(p.now || p.left)}</div><div class="base"><span>${esc(u("pr.carries"))}</span>${esc(p.base)}</div></div></div>
       <div class="why"><p>${esc(p.text)}</p>
+        ${p.links ? `<div class="more"><span>${esc(u("pr.more"))}</span>${p.links.map(([t, h]) => `<a href="${esc(h)}" target="_blank" rel="noopener">${esc(t)}</a>`).join("")}</div>` : ""}
         <button class="discuss-link" data-topic="${PRINCIPLE_IDS[i]}">${esc(u("pr.discuss"))}</button></div>
     </article>`).join("");
 }
