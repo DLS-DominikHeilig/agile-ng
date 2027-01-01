@@ -18,7 +18,7 @@ window.AGILE_I18N.en = {
     "hero.cta2": "Join the discussion",
 
     "pr.title": "Do the agile values need a new foundation?",
-    "pr.lead": "AI builds fast, but it does not ask questions. Whatever it needs to know, you have to settle and write down first.",
+    "pr.lead": "A framework built on the idea that building is expensive is losing its purpose with AI. But frameworks still help bring stakeholders, goals and results together within an organisation. So we ask: what does an agile framework need to cover with AI?",
     "pr.over": "over",
     "pr.carries": "Foundation",
     "wf.aria": "The flow as a waterfall: discovery, goals, build, review. The review leads to the increment, then it starts again",
