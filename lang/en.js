@@ -65,7 +65,7 @@ window.AGILE_I18N.en = {
     { left: "Working software", right: "comprehensive documentation", base: "Living documentation",
       text: "Agents keep it up to date, you check the changes and throw out what is outdated. That gives AI the context it needs to build." },
     { left: "Customer collaboration", right: "contract negotiation", now: "Stakeholder collaboration", base: "Discovery with Appetite Points",
-      text: "You talk to users, clients and experts. Requests, analytics, the market and your own ideas keep flowing in. With shared Appetite Points you explain where you expect the most opportunities." },
+      text: "You talk to users, clients and experts. Requests, analytics, the market and your own ideas keep flowing in. With shared Appetite Points you explain where you expect the biggest opportunities." },
     { left: "Responding to change", right: "following a plan", base: "Knowing your room to move",
       text: "This stays and matters even more, because AI models, laws and markets keep changing. How far can you change within your own context, and when do you have to go beyond it?" }
   ],
@@ -82,8 +82,8 @@ window.AGILE_I18N.en = {
 
   flow: {
     backlog: { t: "Backlog", sub: "with discovery",
-      d: "This holds assumptions that you test in discovery before anything is built. You keep checking the strategy too: anything that no longer fits the product goal goes out.",
-      ask: "How much time is the answer worth to us?" },
+      d: "This holds assumptions that you test in discovery before anything is built. Appetite Points show which of them matter most to you. You keep checking the strategy too: anything that no longer fits the product goal goes out.",
+      ask: "Which assumption do we test first?" },
     planning: { t: "Planning", sub: "set goals",
       d: "For each ticket you set one shared goal: what should change for users? Add the tests you check the result against, called evals for AI features. You estimate the checking effort in Review Points.",
       ask: "How will we know that it works?" },
@@ -108,7 +108,7 @@ window.AGILE_I18N.en = {
     allgemein: ["General", "How much longer does classic agile make sense when agents build with us?"],
     p1: ["A few clear processes", "How do you keep people from building past each other with AI?"],
     p2: ["Living documentation", "Who in your team checks what agents write into the documentation?"],
-    p3: ["Discovery with Appetite Points", "How do you decide how much an idea is worth to you?"],
+    p3: ["Discovery with Appetite Points", "How do you agree on which assumptions matter most?"],
     p4: ["Knowing your room to move", "Which change did you last ignore on purpose?"],
     zyklus: ["The cycle", "Building never stops. Do you still need the sprint as a shared rhythm?"]
   }
