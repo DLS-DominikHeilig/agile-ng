@@ -29,6 +29,8 @@ let flowKey = "planning", topic = "allgemein", hypoOn = false;
 /* ===== Hilfen ===== */
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+/* Kleine Auszeichnung in Texten: *kursiv* und [Linktext](https://…) */
+const rich = s => esc(s).replace(/\*(.+?)\*/g, "<em>$1</em>").replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
 const L = () => window.AGILE_I18N[lang];
 const u = (key, vars) => { let s = L().ui[key]; if (s == null) s = window.AGILE_I18N.de.ui[key] ?? key;
   if (vars && typeof s === "string") for (const k in vars) s = s.split("{" + k + "}").join(vars[k]); return s; };
@@ -84,7 +86,7 @@ function renderPrinciples() {
     <article class="value">
       <div class="then"><b>${esc(p.left)}</b> ${esc(u("pr.over"))} ${esc(p.right)}</div>
       <div class="now"><div class="stack"><div class="top">${esc(p.now || p.left)}</div><div class="base"><span>${esc(u("pr.carries"))}</span>${esc(p.base)}</div></div></div>
-      <div class="why"><p>${esc(p.text)}</p>
+      <div class="why"><p data-path="principles.${i}.text">${rich(p.text)}</p>${p.note ? `<p class="note" data-path="principles.${i}.note">${rich(p.note)}</p>` : ""}
         <button class="discuss-link" data-topic="${PRINCIPLE_IDS[i]}">${esc(u("pr.discuss"))}</button></div>
     </article>`).join("");
 }

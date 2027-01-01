@@ -85,6 +85,7 @@ section{padding:72px 0}
 .stack .base{padding:12px 16px 16px;border-radius:var(--r-md);background:var(--tq)}
 .stack .base span{display:block;font-size:13px;line-height:18px;font-weight:600}
 .value .why p{margin:0 0 10px}
+.value .why .note{font-size:14px;line-height:21px;color:var(--text2);border-left:3px solid var(--tq);padding-left:12px;margin:14px 0}
 @media (min-width:901px){.value{align-items:start}.value .why{padding-top:4px}}
 @media (max-width:900px){.value{grid-template-columns:1fr;gap:16px}}
 .discuss-link{align-self:flex-start;background:none;border:0;padding:0;font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:3px;cursor:pointer;color:var(--n800)}

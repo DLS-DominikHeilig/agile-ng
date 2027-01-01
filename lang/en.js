@@ -65,7 +65,8 @@ window.AGILE_I18N.en = {
     { left: "Working software", right: "comprehensive documentation", base: "Living documentation",
       text: "Agents keep it up to date, you check the changes and throw out what is outdated. That gives AI the context it needs to build." },
     { left: "Customer collaboration", right: "contract negotiation", now: "Stakeholder collaboration", base: "Discovery with Appetite Points",
-      text: "You talk to users, clients and experts. Requests, analytics, the market and your own ideas keep flowing in. With shared Appetite Points you explain where you expect the biggest opportunities." },
+      text: "You talk to users, clients and experts. Requests, analytics, the market and your own ideas keep flowing in. With shared *Appetite Points* you explain where you expect the biggest opportunities.",
+      note: "“Appetite” comes from [Shape Up](https://basecamp.com/shapeup), the way Basecamp works. There, a team decides up front how much time an idea gets at most. Here it means: the more important an assumption, the more points." },
     { left: "Responding to change", right: "following a plan", base: "Knowing your room to move",
       text: "This stays and matters even more, because AI models, laws and markets keep changing. How far can you change within your own context, and when do you have to go beyond it?" }
   ],

@@ -67,7 +67,8 @@ window.AGILE_I18N.de = {
     { left: "Funktionierende Software", right: "umfassende Dokumentation", base: "Lebende Dokumentation",
       text: "Agenten halten sie aktuell, ihr prüft die Änderungen und werft Veraltetes raus. So hat die KI den Kontext, den sie zum Bauen braucht." },
     { left: "Zusammenarbeit mit dem Kunden", right: "Vertragsverhandlung", now: "Zusammenarbeit mit Stakeholdern", base: "Discovery mit Appetite Points",
-      text: "Ihr sprecht mit Nutzer:innen, Auftraggeber:innen und Expert:innen. Anfragen, Analytics, Markt und eigene Ideen fließen laufend dazu. Mit gemeinsamen Appetite Points begründet ihr, wo ihr die größten Opportunities vermutet." },
+      text: "Ihr sprecht mit Nutzer:innen, Auftraggeber:innen und Expert:innen. Anfragen, Analytics, Markt und eigene Ideen fließen laufend dazu. Mit gemeinsamen *Appetite Points* begründet ihr, wo ihr die größten Opportunities vermutet.",
+      note: "„Appetite“ kommt aus [Shape Up](https://basecamp.com/shapeup), der Arbeitsweise von Basecamp. Dort legt ein Team vorab fest, wie viel Zeit eine Idee höchstens bekommt. Hier heißt es: Je wichtiger eine Vermutung, desto mehr Points." },
     { left: "Reagieren auf Veränderung", right: "das Befolgen eines Plans", base: "Den eigenen Spielraum kennen",
       text: "Das bleibt und wird noch wichtiger, denn KI-Modelle, Gesetze und Markt ändern sich ständig. Wie weit könnt ihr euch im eigenen Umfeld verändern, und wann müsst ihr darüber hinaus?" }
   ],
