@@ -36,7 +36,7 @@ window.AGILE_I18N.en = {
     "aco.algo": "In the algorithm",
     "aco.agile": "In the team",
     "aco.limitTitle": "Where the comparison ends",
-    "aco.limit": "In one experiment, ants had two paths of equal length. In the end all of them took the same one, by chance (Dorigo and Stützle, “Ant Colony Optimization”). Teams, too, easily mistake habit for the best solution. And the algorithm knows its goal exactly, while you have to find yours first.",
+    "aco.limit": "In one experiment, ants had two paths of equal length. In the end all of them took the same one, by chance (Dorigo and Stützle, “Ant Colony Optimization”). Teams, too, easily mistake habit for the best solution. And the algorithm knows its goal exactly, while you have to define yours first.",
     "cy.title": "The agile waterfall in a sprint",
     "cy.lead": "Click a step.",
     "cy.ask": "Ask your team",

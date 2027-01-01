@@ -38,7 +38,7 @@ window.AGILE_I18N.de = {
     "aco.algo": "Im Algorithmus",
     "aco.agile": "Im Team",
     "aco.limitTitle": "Wo der Vergleich aufhört",
-    "aco.limit": "In einem Experiment hatten Ameisen zwei gleich lange Wege. Am Ende liefen alle denselben, aus Zufall (Dorigo und Stützle, „Ant Colony Optimization“). Auch Teams halten Gewohnheit leicht für die beste Lösung. Und der Algorithmus kennt sein Ziel genau, ihr müsst eures erst finden.",
+    "aco.limit": "In einem Experiment hatten Ameisen zwei gleich lange Wege. Am Ende liefen alle denselben, aus Zufall (Dorigo und Stützle, „Ant Colony Optimization“). Auch Teams halten Gewohnheit leicht für die beste Lösung. Und der Algorithmus kennt sein Ziel genau, ihr müsst eures erst definieren.",
     "cy.title": "Der agile Wasserfall im Sprint",
     "cy.lead": "Klick auf einen Schritt.",
     "cy.ask": "Frage an euer Team",
